@@ -16,7 +16,7 @@ Bu depo, Av. Ali Güvenç Kiraz'ın iki kitabının (emlak danışmanlığı, ke
 |---|---|
 | `skills/tasinmaz-hukuku/SKILL.md` | Elle. Frontmatter `description` 1024 karakteri geçmemeli |
 | `references/legaluga-araclari.md` | Elle |
-| `references/mevzuat/6306-uygulama-yonetmeligi.md` | Üretilir: `python3 araclar/yonetmelik2md.py <pdftotext -layout çıktısı> <çıktı.md> <kaynak_url> <tarih>`. Yeni konsolide PDF gelince yeniden üret; elle düzenleme |
+| `references/mevzuat/6306-uygulama-yonetmeligi.md`, `planli-alanlar-imar-yonetmeligi.md`, `istanbul-imar-yonetmeligi-metin.md` | Üretilir: `python3 araclar/yonetmelik2md.py <girdi> <çıktı.md> <kaynak_url> <tarih> [--baslik ...] [--son-degisiklik ...] [--html]`. Yeni konsolide metin gelince yeniden üret; elle düzenleme |
 | `references/mevzuat/6306-yonetmelik-ekleri.md` | KDB'nin "Uygulama Yönetmeliğine Ait Ekler" paketinden (Şubat 2026) dönüştürüldü; yeni paket gelirse yeniden dönüştür |
 | `references/kdb-belgeleri.md` | Üretilir: `python3 araclar/kdb_uret.py` (girdi `araclar/kdb-belgeleri.json`, `kdb-sss.json`; yorumlar betikteki `YORUM` sözlüğünde) |
 | `references/dis-kaynaklar.md` | Elle. Kitap dışı kaynak notları; her not kaynağını, tarihini ve kitapla ilişkisini taşır, kaynağın metni kopyalanmaz |

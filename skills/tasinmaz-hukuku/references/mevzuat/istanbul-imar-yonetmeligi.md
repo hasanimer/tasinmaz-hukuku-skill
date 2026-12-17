@@ -1,6 +1,6 @@
 # İstanbul İmar Yönetmeliği ve İBB plan duyuruları: kitaba ek notlar
 
-Bu dosya yönetmeliğin metnini kopyalamaz; skill'i ilgilendiren hükümlerin yerini ve kısa özetini verir. Kaynaklar 09.12.2026'da okundu.
+Bu dosya skill'i ilgilendiren hükümlerin özetini ve İBB plan arşivi rehberini verir; yönetmeliğin resmî konsolide tam metni artık `references/mevzuat/istanbul-imar-yonetmeligi-metin.md` dosyasındadır (ör. `grep -n -A15 "^### MADDE 57$" references/mevzuat/istanbul-imar-yonetmeligi-metin.md`). Kaynaklar 09.12.2026'da okundu, 17.12.2026'da güncelliği yeniden teyit edildi.
 
 ## Yönetmelik
 

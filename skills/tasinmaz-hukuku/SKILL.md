@@ -65,7 +65,7 @@ Komutlar skill dizininden çalışır (`cd` ile bu SKILL.md'nin bulunduğu dizin
 
 ## Yanıt biçimi
 
-- **Teyit beyanı yalnız gerçekten çağırdığın araç için yazılır.** Bu oturumda çağırmadıysan "kitaba ve skill'in 08.12.2026 teyidine göre, bu oturumda ayrıca teyit edilmedi" yaz. Madde numarası, Resmî Gazete sayısı, karar künyesi ve tarihi yalnız kitapta (soru numarasıyla) ya da araç çıktısında gördüysen yaz; görmediğin ayrıntı ekleme (ör. kitapta olmayan madde numarası, kayıt tarihi).
+- **Teyit beyanı yalnız gerçekten çağırdığın araç için yazılır.** Bu oturumda çağırmadıysan "kitaba ve skill'in 17.12.2026 teyidine göre, bu oturumda ayrıca teyit edilmedi" yaz. Madde numarası, Resmî Gazete sayısı, karar künyesi ve tarihi yalnız kitapta (soru numarasıyla) ya da araç çıktısında gördüysen yaz; görmediğin ayrıntı ekleme (ör. kitapta olmayan madde numarası, kayıt tarihi).
 
 - **Kısa cevap** önce: bir iki cümle, koşuluyla birlikte ("evet, şu şartla"). Olgular eksikse olasılık yönü bildirme; iki yönlü koşullu cevap ver.
 - **Dayanak**: kural başına kaynak. Kitap atfı `(Kiraz, Kentsel Dönüşüm, soru 46, s.46)` ya da `(Kiraz, Emlak Danışmanlığı, soru 10, s.14)`; sonraki geçişlerde "soru 46". `K-46`, `E-10` gibi kimlikler iç kullanımdır, kullanıcıya dönük metne yazma. Mevzuat atfı `6306 s.K. m.6/1`; karar atfı tam künye + doğrulama durumu. Yalnız okuduğun ve kullandığın soruya atıf yap.
@@ -85,11 +85,13 @@ Komutlar skill dizininden çalışır (`cd` ile bu SKILL.md'nin bulunduğu dizin
 - **Teknik ve mali konuda kesin konuşma.** Yapının güçlendirilebilirliği, emsal/kat hakkı, değerleme, vergi istisnasının somut işleme uygulanması uzman ve idare işidir; kitabın çerçevesini ver, kesin sonuç vaat etme.
 - **Hukuki görüş değildir.** Somut dosyada tapu kaydı, sözleşme metni ve tebligat tarihleri görülmeden kesin sonuç bildirme; hangi belgenin sonucu değiştireceğini söyle.
 
-## Güncellik (08.12.2026 itibarıyla)
+## Güncellik (17.12.2026 itibarıyla)
 
-- 6306 Uygulama Yönetmeliği: son değişiklik 04.02.2026 (RG 33158); kitapta işli. Taşınmaz Ticareti Hakkında Yönetmelik: son değişiklik 01.10.2026 (RG 33387); kitapta işli.
-- **Güvenli Ödeme Sistemi** (E-43): Yönetmelik Geçici m.1/10 ve TKGM'nin 30.11.2026 tarihli yazısına göre **01.12.2026'dan itibaren zorunlu** (`references/mevzuat/guvenli-odeme-sistemi.md`). Sınır: TAKBİS'te "Güvenli Ödeme" işareti çıkmayan satışlarda tapu kontrolü yapılmaz ve kapsam dışı satışlar Resmî Gazete'de yayımlanmayan protokolle belirlenir; somut işlemde Web-tapu başvurusuna bakılır. Yeni bir erteleme için `resmi_gazete_ara` (`ifade: "Taşınmaz Ticareti"`) ile denetle.
-- Yıla bağlı tutarlar (kira yardımı 2026 tutarları, Yarısı Bizden destekleri ve 31.12.2027 tarihi, 3 milyon TL'ye kadar kredi, yapı yaklaşık maliyeti) her yıl değişir: çekirdek tabloya ve `sureler-oranlar.md`'deki "Tarihe duyarlı bilgiler" tablolarına bak, Başkanlık (kdb.gov.tr) duyurusundan teyit et.
+- 6306 sayılı Kanun, KMK (634), TBK (6098 m.520-525), 6306 Uygulama Yönetmeliği (son değişiklik 04.02.2026 RG 33158), Taşınmaz Ticareti Hakkında Yönetmelik (son değişiklik 01.10.2026 RG 33387), Planlı Alanlar İmar Yönetmeliği (son değişiklik 01.07.2026 RG 33297) ve İstanbul İmar Yönetmeliği (son değişiklik 07.12.2018 RG 30618) **17.12.2026**'da Resmî Gazete'den teyit edildi; yeni değişiklik yok.
+- **6585 m.18 — 2027 idari para cezaları:** RG 16.12.2026 (sayı 33462, yürürlük 01.01.2027, %27,83 YDO) ile Taşınmaz Ticareti Yönetmeliği ihlallerine uygulanan m.18/1-(i) cezası **36.584 – 1.097.573 TL**, denetimi engelleme/belge vermeme m.18/1-(j) **182.927 – 914.644 TL** oldu (`references/sureler-oranlar.md`, `references/mevzuat.md`).
+- **AYM E. 2026/22, K. 2026/179 (RG 17.12.2026-33463):** 3194 s. İmar Kanunu m.18/14'teki hisseli arsalarda *"...veya fiilî kullanım esasına göre..."* müstakil hâle getirme ibaresi iptal edildi (yürürlük: **17.09.2027**). Ayrıca **AYM E. 2026/23, K. 2026/162 (RG 06.11.2026-33422)** ile TMK m.734/2 (önalım davasında rayiç bedel) ve geçici m.1/2 iptal edildi (yürürlük: **06.08.2027**; 6306 m.6/5-b Başkanlık ön alım hakkından ayrıdır).
+- **Güvenli Ödeme Sistemi** (E-43): Yönetmelik Geçici m.1/10 ve TKGM'nin 30.11.2026 yazısı 01.12.2026 başlangıcıyla zorunlu çerçeve kurarken, Ticaret Bakanlığı'nın 30.11.2026 duyurusunda ilk aşamada **isteğe bağlı** kullanım bildirilmiştir (`references/mevzuat/guvenli-odeme-sistemi.md`). TAKBİS'te "Güvenli Ödeme" işareti çıkmayan satışlarda tapu kontrolü yapılmaz ve kapsam dışı satışlar Resmî Gazete'de yayımlanmayan protokolle belirlenir; somut işlemde Web-tapu başvuru ekranına bakılır ve yeni değişiklik için `resmi_gazete_ara` (`ifade: "Taşınmaz Ticareti"`) ile denetlenir.
+- Yıla bağlı tutarlar (kira yardımı 2026 tutarları, Yarısı Bizden destekleri ve 31.12.2027 tarihi, 3 milyon TL'ye kadar kredi, yapı yaklaşık maliyeti, 6502 THH 2027 parasal sınırı) her yıl değişir: çekirdek tabloya ve `sureler-oranlar.md`'deki "Tarihe duyarlı bilgiler" tablolarına bak, Başkanlık (kdb.gov.tr) ve Resmî Gazete'den teyit et.
 
 ## Referans haritası
 
@@ -106,7 +108,8 @@ Komutlar skill dizininden çalışır (`cd` ile bu SKILL.md'nin bulunduğu dizin
 | `references/kararlar.md` | Kitaplarda anılan kararlar ve Legaluga künye doğrulama sonucu |
 | `references/mevzuat.md` | Dayanak mevzuat, değişiklik tarihleri, resmî bağlantılar, Legaluga erişimi |
 | `references/legaluga-araclari.md` | Araç seçimi, yönetmelik boşluğu, künye sonucunun okunması, kitapta olmayan usul süreleri |
-| `references/mevzuat/istanbul-imar-yonetmeligi.md` | İstanbul İmar Yönetmeliği (RG 20.05.2018, son değişiklik 07.12.2018): ruhsat süresi m.57, riskli yapı geçiş hükmü geçici m.3/2 (01.10.2017 öncesi, üçte iki noter onaylı sözleşme); İBB askıdaki planlar sayfası; `scripts/ibb_plan_ara.py` ile İBB plan arşivinde ilçe, mahalle, ada, metin ve askı tarihine göre arama |
+| `references/mevzuat/planli-alanlar-imar-yonetmeligi.md` | Planlı Alanlar İmar Yönetmeliği resmî konsolide tam metni (mevzuat.gov.tr, 25.11.2026; son değişiklik 01.07.2026 RG 33297 işli). Maddeyi `grep -n -A20 "^### MADDE 54$"` veya `"^### GEÇİCİ MADDE 3$"` ile oku (K-141, tevhit m.7, tanımlar m.4, ruhsat m.54-57) |
+| `references/mevzuat/istanbul-imar-yonetmeligi.md` | İstanbul İmar Yönetmeliği özeti (m.57, geçici m.3/2) ve İBB askıdaki planlar + `scripts/ibb_plan_ara.py` rehberi. Tam metin: `references/mevzuat/istanbul-imar-yonetmeligi-metin.md` (`grep -n -A20 "^### MADDE 57$"`) |
 | `references/mevzuat/7579-sayili-kanun.md` | 7579 sayılı torba kanun (RG 22.05.2026): KMK m.70 yönetim planı çoğunluğu beşte dörtten üçte ikiye (güçlendirmedeki m.19/2 beşte dört **değişmedi**), deprem bölgesi hibe ve kredilerinin haczedilemezliği, sahte müteahhitlik belgesi ve beton cezaları, zemin etüt kuruluşları |
 | `references/mevzuat/guvenli-odeme-sistemi.md` | TKGM'nin 30.11.2026 tarihli Güvenli Ödeme Sistemi yazısının özeti: 01.12.2026'dan itibaren zorunluluk, Web-tapu başvurusu, havuz hesabı, bloke, yevmiyeyle aktarım, iptalde iade |
 | `references/mevzuat/6306-yonetmelik-ekleri.md` | 2026 formları: Ek-12 toplantı bildirim formu, Ek-12 ilan tutanağı, toplantı bilgilendirme notu, Ek-13 yeniden satış bildirim formu. Toplantı çağrısı ya da pay satışı hazırlarken ve satışa itiraz sorulduğunda oku (payı satılan malik idareye itiraz edemez, satıştan sonra 30 gün içinde dava açar) |
