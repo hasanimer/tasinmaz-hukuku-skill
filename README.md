@@ -43,7 +43,9 @@ ln -sfn "$(pwd)/skills/tasinmaz-hukuku" ~/.agents/skills/tasinmaz-hukuku
 
 Skill; emlakçı, komisyon, simsarlık, yer gösterme belgesi, kapora, EİDS, Güvenli Ödeme Sistemi, kentsel dönüşüm, riskli yapı, 6306, salt çoğunluk, müteahhit, kat karşılığı, erken tapu devri, kira yardımı gibi konular sorulduğunda kendiliğinden devreye girer.
 
-**Önerilen bağlayıcı (isteğe bağlı):** Legaluga MCP (`https://mcp.legaluga.com/mcp`). Skill yanıtı güncel mevzuat ve içtihattan teyit etmek için bunu çağırır; yüklü değilse de skill tek başına çalışır, yalnızca yanıtı "kitaba göre, teyit edilmedi" diye işaretler. İsteğe bağlı ikinci ve üçüncü kaynak: De Jure AI ve Yargı PRO ([`references/legaluga-araclari.md`](skills/tasinmaz-hukuku/references/legaluga-araclari.md)).
+**Önerilen bağlayıcı ve haricî kaynaklar (isteğe bağlı):**
+- **Legaluga MCP** (`https://mcp.legaluga.com/mcp`): Skill yanıtı güncel mevzuat ve içtihattan teyit etmek için bunu çağırır; yüklü değilse de skill tek başına çalışır, yalnızca yanıtı "kitaba göre, teyit edilmedi" diye işaretler. İsteğe bağlı ikinci ve üçüncü kaynak: De Jure AI ve Yargı PRO ([`references/legaluga-araclari.md`](skills/tasinmaz-hukuku/references/legaluga-araclari.md)).
+- **Karar Derlemeleri** ([`hasanimer/karar-derlemeleri`](https://github.com/hasanimer/karar-derlemeleri), derleyen: [Av. Hakan Dimdik](https://x.com/hakandimdik)): Kentsel dönüşüm (6306 §7 — 1.909 karar), kat karşılığı inşaat (`arsa-payi` — 7.955 karar), yükleniciden satın alanlar, eser sözleşmesi, kat mülkiyeti, imar planı ve Yapı Kayıt Belgesi derlemeleri `scripts/karar_derlemesi_ara.py` üzerinden doğrudan bağlanır (metinler bu depoda kopyalanmaz; yerel kopya varsa diskten, yoksa GitHub'dan okunur; bkz. [`references/karar-derlemeleri.md`](skills/tasinmaz-hukuku/references/karar-derlemeleri.md)).
 
 ## Örnek sorular ve yanıt biçimi
 
@@ -85,6 +87,7 @@ skills/tasinmaz-hukuku/
   scripts/
     ara.py                      Soru arama ve soru metni getirme (yalnız standart kütüphane)
     ibb_plan_ara.py             İBB imar planı arşivinde açık API ile arama (yalnız İstanbul)
+    karar_derlemesi_ara.py      hasanimer/karar-derlemeleri (Av. Hakan Dimdik) konu, künye ve karar pasajı arama
   references/
     kentsel/, emlak/            Kitap metni, bölüm bölüm (soru başlıkları ## düzeyinde)
     dizin-kentsel.md, dizin-emlak.md   Soru dizini: ana fikir ve dayanak
@@ -92,6 +95,7 @@ skills/tasinmaz-hukuku/
     tuzaklar.md                 Kitapların düzelttiği yaygın yanlışlar
     kontrol-listeleri.md        Sözleşme ve dosya kontrol listeleri
     kararlar.md                 Anılan kararlar, künye doğrulaması, ilke-metin karşılaştırması
+    karar-derlemeleri.md        Haricî karar-derlemeleri konu haritası ve atıf/doğrulama kuralları
     mevzuat.md                  Dayanak mevzuat, değişiklik tarihleri, resmî bağlantılar
     legaluga-araclari.md        Hangi ihtiyaç için hangi araç, bilinen boşluklar
     mevzuat/                    6306 Uygulama, Planlı Alanlar ve İstanbul İmar Yönetmelikleri konsolide tam metinleri; 2026 formları (Ek-12, Ek-13), 7579 s.K. ve Güvenli Ödeme Sistemi notları
@@ -121,6 +125,7 @@ Arama betikleri:
 python3 skills/tasinmaz-hukuku/scripts/ara.py "emlakçıya komisyon ödemek zorunda mıyım"
 python3 skills/tasinmaz-hukuku/scripts/ara.py --soru K-46 --soru E-12
 python3 skills/tasinmaz-hukuku/scripts/ibb_plan_ara.py --metin "riskli yap" --adet 10
+python3 skills/tasinmaz-hukuku/scripts/karar_derlemesi_ara.py --derleme arsa-payi --konu "pay satışı"
 ```
 
 Kimlikler: `K-<n>` kentsel dönüşüm sorusu (1-219; soru numarası kitap sayfasıyla aynıdır), `E-<n>` emlak sorusu (1-50), `E-Ö<n>` uygulama örneği, `E-EİDS-<n>` EİDS eki, `E-Mevzuat-A/B` mevzuat eki.
@@ -160,5 +165,6 @@ Yeni bir Resmî Gazete değişikliği, güncel tutar ya da hata bildirmek için 
 - **Kod, betikler ve skill altyapısı** (`araclar/`, `skills/tasinmaz-hukuku/SKILL.md`, `skills/tasinmaz-hukuku/scripts/`): [MIT Lisansı](LICENSE).
 - **Kitap metinleri ve PDF'ler** (`kaynak/`, `skills/tasinmaz-hukuku/references/emlak/`, `skills/tasinmaz-hukuku/references/kentsel/`): Telif hakkı **Av. Ali Güvenç Kiraz**'a aittir ve MIT Lisansı kapsamı dışındadır. Yazarın 17.12.2026 tarihli izniyle ticari amaç gütmeden, ücretsiz ve kaynak gösterilerek paylaşılmaktadır ([NOTICE](NOTICE)).
 - **Resmî mevzuat ve kamu belgeleri** (`references/mevzuat/`, `references/kdb-belgeleri.md`): Resmî kaynaklara dayanır; güncel metinler her zaman ilgili resmî yayımlardan doğrulanmalıdır.
+- **Bağlı haricî emsal arşivi** ([`hasanimer/karar-derlemeleri`](https://github.com/hasanimer/karar-derlemeleri)): Derleme içeriklerinin hakları **[Av. Hakan Dimdik](https://x.com/hakandimdik)**'e aittir; bu depoda karar metinleri barındırılmaz, yalnız bağlantı ve arama betiği sunulur ([NOTICE](NOTICE)).
 
-Kıymetli eserlerini herkesin erişimine ücretsiz sunduğu ve bu çalışmanın paylaşımına izin verdiği için **[Av. Ali Güvenç Kiraz](https://x.com/agkiraz)**'a teşekkür ederiz.
+Kıymetli eserlerini herkesin erişimine ücretsiz sunduğu ve bu çalışmanın paylaşımına izin verdiği için **[Av. Ali Güvenç Kiraz](https://x.com/agkiraz)**'a; hukuk camiasına açık emsal derlemeleri için **[Av. Hakan Dimdik](https://x.com/hakandimdik)**'e teşekkür ederiz.

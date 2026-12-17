@@ -75,6 +75,12 @@ jobs:
               )
               assert expected in out, f"Beklenen '{expected}' bulunamadı ({args})"
           print(f"ara.py duman testleri OK ({len(checks)} sorgu)")
+          out_kd = subprocess.check_output(
+              ["python3", "skills/tasinmaz-hukuku/scripts/karar_derlemesi_ara.py", "--listele"],
+              text=True,
+          )
+          assert "arsa-payi" in out_kd and "yukleniciden-satin-alan" in out_kd
+          print("karar_derlemesi_ara.py --listele OK")
           PY
 
       - name: Türetilmiş dosyaların senkron denetimi

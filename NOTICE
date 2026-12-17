@@ -37,7 +37,17 @@ Kentsel Dönüşüm Başkanlığı (kdb.gov.tr) kaynaklarına dayanır (5846 say
 Fikir ve Sanat Eserleri Kanunu m.31). Resmî metinlerin güncel aslı her
 zaman ilgili resmî kaynaklardan teyit edilmelidir.
 
-4. Hukuki Görüş Değildir
+4. Bağlı Haricî Emsal Arşivi (hasanimer/karar-derlemeleri)
+skills/tasinmaz-hukuku/scripts/karar_derlemesi_ara.py ve
+references/karar-derlemeleri.md, Av. Hakan Dimdik (https://x.com/hakandimdik)
+tarafından derlenen hasanimer/karar-derlemeleri arşivine bağlantı verir.
+Derleme metinlerinin, tasniflerinin ve karar alıntılarının hakları
+Av. Hakan Dimdik'e aittir ve bu depoda barındırılmaz; talep anında haricî
+kaynaktan okunur. Alıntı yaparken derleyen Av. Hakan Dimdik, derleme adı ve
+konu başlığı kaynak gösterilmeli; karar metinleri resmî kaynaklardan
+doğrulanmalıdır.
+
+5. Hukuki Görüş Değildir
 Bu depodaki bilgi, özet ve skill çıktıları genel bilgilendirme amaçlıdır;
 somut olay bakımından hukuki görüş veya avukatlık danışmanlığı yerine
 geçmez.
