@@ -10,7 +10,7 @@
 | A'dan Z'ye Kentsel Dönüşüm: Pratik Bilgiler | 219 soru, özet kartları ve 12 uygulama vakası | Mevzuat kontrolü: 20.10.2026 |
 | Ek mevzuat ve KDB / TKGM doğrulamaları | 6306 Uygulama Yönetmeliği konsolide metni ve 2026 formları (Ek-12, Ek-13), KDB belgeleri, 7579 s.K., Güvenli Ödeme Sistemi, İstanbul İmar Yönetmeliği | Teyit: 08-09.12.2026 |
 
-> **Kaynak ve izin.** Kitap metinlerinin telif hakkı eser sahibi **[Av. Ali Güvenç Kiraz](https://x.com/agkiraz)**'a aittir. Her iki kitap da yazar tarafından herkese açık ve ücretsiz olarak sunulmuş olup, yazarın 17.12.2026 tarihli açık izniyle ticari amaç gütmeden, ücretsiz ve kaynak gösterilerek paylaşılmaktadır (ayrıntı için [NOTICE](NOTICE)). Skill yanıtlarında kitaptan uzun alıntı yapılmaz; özetlenir, eser sahibi ve soru numarası kaynak gösterilir.
+> **Kaynak ve izin.** Kitap metinlerinin telif hakkı eser sahibi **[Av. Ali Güvenç Kiraz](https://x.com/agkiraz)**'a aittir. Her iki kitap da yazar tarafından [herkese açık ve ücretsiz olarak sunulmuş](https://x.com/agkiraz/status/2133445554021503160) olup, yazarın 17.12.2026 tarihli açık izniyle ticari amaç gütmeden, ücretsiz ve kaynak gösterilerek paylaşılmaktadır (ayrıntı için [NOTICE](NOTICE)). Skill yanıtlarında kitaptan uzun alıntı yapılmaz; özetlenir, eser sahibi ve soru numarası kaynak gösterilir.
 
 ## Kurulum
 
