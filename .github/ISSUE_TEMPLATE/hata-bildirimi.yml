@@ -1,0 +1,41 @@
+name: Hata veya eksik bildirimi
+description: PDF dönüşüm hatası, başvuru tablosu yanlışı, arama betiği sorunu veya kırık bağlantı bildir
+title: "[Hata] "
+labels: ["hata"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Lütfen müvekkil adı, dosya numarası veya gerçek parsele ait kişisel veri paylaşmayın.
+  - type: dropdown
+    id: tur
+    attributes:
+      label: Hata türü
+      options:
+        - PDF-Markdown dönüşüm hatası (bozuk paragraf, eksik sözcük, şekil)
+        - Başvuru dosyası / çekirdek tablo / karar özeti hatası
+        - Arama veya İBB plan betiği hatası
+        - Kırık bağlantı veya dokümantasyon hatası
+    validations:
+      required: true
+  - type: input
+    id: konum
+    attributes:
+      label: İlgili dosya, sayfa veya soru kimliği
+      placeholder: "Örn. K-46, E-18, skills/tasinmaz-hukuku/scripts/ara.py"
+    validations:
+      required: true
+  - type: textarea
+    id: aciklama
+    attributes:
+      label: Sorun ve beklenen düzeltme
+      description: Mevcut metni/davranışı ve olması gerekeni (varsa kaynak sayfa veya bağlantı ile) yazın.
+    validations:
+      required: true
+  - type: checkboxes
+    id: gizlilik
+    attributes:
+      label: Gizlilik onayı
+      options:
+        - label: Bu bildirimde müvekkil adı, T.C. kimlik no, açık adres, dosya no veya kişisel veri bulunmadığını onaylıyorum.
+          required: true

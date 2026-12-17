@@ -1,0 +1,86 @@
+name: Doğrulama
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  dogrula:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu al
+        uses: actions/checkout@v4
+
+      - name: Python kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Python sözdizimi denetimi
+        run: |
+          python3 -m py_compile araclar/*.py skills/tasinmaz-hukuku/scripts/*.py
+
+      - name: SKILL.md üstveri ve dönüştürülmemiş işaret denetimi
+        run: |
+          python3 - <<'PY'
+          import glob, sys
+
+          text = open("skills/tasinmaz-hukuku/SKILL.md", encoding="utf-8").read()
+          assert text.startswith("---\n"), "SKILL.md frontmatter eksik"
+          fm = text.split("---\n", 2)[1]
+          fields = {}
+          for line in fm.splitlines():
+              if ":" in line:
+                  k, v = line.split(":", 1)
+                  fields[k.strip()] = v.strip()
+          assert fields.get("name") == "tasinmaz-hukuku", f"Beklenmeyen skill adı: {fields.get('name')}"
+          desc = fields.get("description", "")
+          assert 0 < len(desc) <= 1024, f"description uzunluğu geçersiz: {len(desc)}"
+          print(f"SKILL.md OK (description={len(desc)} karakter)")
+
+          unconverted = []
+          for pattern in ("skills/tasinmaz-hukuku/references/kentsel/*.md", "skills/tasinmaz-hukuku/references/emlak/*.md"):
+              for path in sorted(glob.glob(pattern)):
+                  content = open(path, encoding="utf-8").read()
+                  for marker in ("ŞEKİL:", "TABLO-HAM"):
+                      if marker in content:
+                          unconverted.append((path, marker))
+          assert not unconverted, f"Dönüştürülmemiş blok bulundu: {unconverted}"
+          print("Dönüştürülmemiş ŞEKİL/TABLO-HAM yok")
+          PY
+
+      - name: Arama betiği duman testleri
+        run: |
+          python3 - <<'PY'
+          import subprocess
+
+          checks = [
+              (["--soru", "K-46"], "[K-46]"),
+              (["--soru", "E-13"], "[E-13]"),
+              (["--soru", "E-EİDS-1"], "[E-EİDS-1]"),
+              (["--soru", "E-Ö1"], "[E-Ö1]"),
+              (["emlakçıya komisyon ödemek zorunda mıyım", "--adet", "5"], "[E-"),
+              (["--kitap", "kentsel", "pay satışı rayiç", "--adet", "5"], "[K-69]"),
+          ]
+          for args, expected in checks:
+              out = subprocess.check_output(
+                  ["python3", "skills/tasinmaz-hukuku/scripts/ara.py", *args],
+                  text=True,
+              )
+              assert expected in out, f"Beklenen '{expected}' bulunamadı ({args})"
+          print(f"ara.py duman testleri OK ({len(checks)} sorgu)")
+          PY
+
+      - name: Türetilmiş dosyaların senkron denetimi
+        run: |
+          python3 araclar/basvuru_uret.py araclar/cikarim.json
+          python3 araclar/kdb_uret.py
+          python3 skills/tasinmaz-hukuku/scripts/ara.py --dizin
+          python3 araclar/birlestir.py
+          git diff --exit-code

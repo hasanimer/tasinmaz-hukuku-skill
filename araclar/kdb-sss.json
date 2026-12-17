@@ -1,0 +1,88 @@
+[
+ {
+  "key": "riskli-yapi-sss",
+  "ad": "Riskli Yapılara İlişkin Sıkça Sorulan Sorular",
+  "url": "https://kdb.gov.tr/files/riskliyapi-sss.pdf (sitede HTTP 500 veriyor; kullanıcının indirdiği kopyadan okundu, 09.12.2026)",
+  "okundu": true,
+  "belge_tarihi": "Haziran 2026 (PDF oluşturma tarihi 10.06.2026); 3 sayfa",
+  "ozet": "KDB'nin riskli yapı sürecini 13 başlıkta özetleyen SSS belgesi: tespit, tapuya şerh, tebligat, itiraz, tahliye ve yıkım, idarece yıkım ve masraf, güçlendirme, toplantı ve salt çoğunluk, teklif bildirimi, satış talebi ve rayiç, satış yeri ve zamanı, açık artırma, tam muvafakat.",
+  "celiskiler": [
+   {
+    "soru": "K-62 - K-64 (teklif bildirimi)",
+    "skill_ne_diyor": "Tapuya e-tebligat adresi bildirilmişse elektronik tebligat; bildirilmemişse noter veya muhtarlıkta 15 gün ilan (Ek-8/Ek-10).",
+    "belge_ne_diyor": "Noter veya muhtarlıkta 15 gün ilan; tapuya elektronik posta adresi bildirenlere e-posta üzerinden \"de\" bildirim yapılır. Yönetmelik m.15/2 metni skill'i doğrular: e-tebligat adresi bildirene elektronik yoldan, bildirmeyene noter veya muhtarlıkla. SSS ifadesi sadeleştirmedir; Yönetmeliği esas al.",
+    "onem": "dusuk"
+   }
+  ],
+  "yeni_bilgiler": [
+   {
+    "konu": "Satış talebinin yapılacağı yer",
+    "bilgi": "Karara katılmayanların paylarının satışı için talep, salt çoğunlukla karar alan maliklerce gerekli belgelerle İstanbul'da ilçe belediyesine, diğer illerde Kentsel Dönüşüm Müdürlüğüne yapılır.",
+    "belge_yeri": "m.10",
+    "ilgili_soru": "K-62, K-66"
+   },
+   {
+    "konu": "Kat irtifakı kurulmamış arsa paylı tapuda tespit",
+    "bilgi": "Kat irtifakı veya kat mülkiyeti kurulmamış arsa paylı taşınmazda fiilen bulunan yapının riskli yapı tespitini yapının sahibi olan arsa payı sahibi yaptırır. Yapı başkasına aitse ve bu tapuda şerhliyse, tespiti lehine şerh bulunan taraf yaptırır.",
+    "belge_yeri": "m.1",
+    "ilgili_soru": "K-28, K-31"
+   },
+   {
+    "konu": "Teknik heyetin yapısı",
+    "bilgi": "İtirazları inceleyen teknik heyet yedi üyelidir: üniversitelerden bildirilen dört üye ve Başkanlık teşkilatından üç üye (ikisi inşaat mühendisi, biri jeoloji veya jeofizik mühendisi).",
+    "belge_yeri": "m.4",
+    "ilgili_soru": "K-36"
+   },
+   {
+    "konu": "Satışa tabi payın tapuya belirtmesi",
+    "bilgi": "Satış başvurusu uygun görülünce satılacak payın tapu kütüğünün beyanlar hanesine, 6306 uyarınca satışa tabi olduğu ve devri gerektiren işleme tabi tutulamayacağı yönünde belirtme yapılması tapu müdürlüğünden istenir.",
+    "belge_yeri": "m.10",
+    "ilgili_soru": "K-67"
+   },
+   {
+    "konu": "Satış yeri ve zamanının bildirimine müteahhit de dahil",
+    "bilgi": "Satışın yeri ve zamanı, salt çoğunlukla anlaşan maliklere, kendisi de malik olması şartıyla anlaştıkları müteahhide ve payı satılacak maliklere bildirilir: muhtarlıkta 15 gün ilan ve e-Devlet bildirimi ya da tapuya e-tebligat adresi bildirilmişse elektronik tebligat.",
+    "belge_yeri": "m.11",
+    "ilgili_soru": "K-68"
+   },
+   {
+    "konu": "Üçüncü kişinin satışa katılma şartı",
+    "bilgi": "Üçüncü kişi, satıştan önce salt çoğunluk kararını kabul edeceğini ve bu karara göre yapılan sözleşmeyi ve diğer belgeleri imzalayacağını yazılı olarak beyan etmeli ve payın rayiç değerinin yüzde onu oranında nakit teminatı muhasebe birimine yatırmalıdır.",
+    "belge_yeri": "m.12",
+    "ilgili_soru": "K-68"
+   },
+   {
+    "konu": "Ruhsat ve tam muvafakat",
+    "bilgi": "Salt çoğunluk kararıyla tevhit, ifraz, yıkım ve yapı ruhsatı gibi işlemler yapılabilir; ama yapının tamamlanması, kat irtifakı/kat mülkiyeti ve yapı kullanma izin belgesi tam muvafakat ister. Bu nedenle ruhsattan önce ya da sonra karara katılmayanların paylarının satışı tamamlanıp tapuda yeni malik adına tescil edilmesi zorunludur.",
+    "belge_yeri": "m.8, m.13",
+    "ilgili_soru": "K-53, K-67"
+   },
+   {
+    "konu": "İdarenin yıkılamayan yapıları bildirmesi",
+    "bilgi": "İdare, tahliye ve yıkımı gerçekleştirilemeyen riskli yapıların bilgi ve belgelerini ikişer aylık dönemlerle Müdürlüğe bildirir.",
+    "belge_yeri": "m.6",
+    "ilgili_soru": "K-40, K-41"
+   }
+  ],
+  "teyitler": [
+   "Tespit bildirimi: tutanağın yapıya asılması, e-Devlet bildirimi ve muhtarlıkta 15 gün ilan; ilanın son günü tebliğ sayılır; Başkanlık sitesinde de 15 gün ilan (K-24, K-34).",
+   "Teknik itiraz muhtarlık ilanının son gününden itibaren 15 gün içinde Müdürlüğe ya da yetki devri varsa İdareye dilekçeyle (K-35).",
+   "Tahliye ve yıkım için 90 günü geçmeyen süre; idarece yapılan masraflar tebligattan itibaren 1 ay içinde ödenir, ödenmezse 6183 sayılı Kanunla tahsil (K-40, K-41).",
+   "Güçlendirme koşulları yıkım süresi içinde: teknik uygunluk, KMK 19/2 kararı, proje, ruhsat; bitince riskli yapı belirtmesinin kaldırılması için başvuru (K-45).",
+   "Toplantı yapının yıkılması şartı aranmaksızın, maliklerden birinin istemiyle; toplantı ve karar hisseleri oranında en az salt çoğunlukla (K-56).",
+   "Bedel Tespiti Komisyonu ve Satış Komisyonu en az üç kişiden oluşur (K-69).",
+   "Elektronik tebligat adrese ulaştığı günü izleyen beşinci günün sonunda yapılmış sayılır (K-63)."
+  ]
+ },
+ {
+  "key": "yerinde-donusum-sss",
+  "ad": "Yerinde Dönüşüm Sıkça Sorulan Sorular",
+  "url": "https://kdb.gov.tr/files/yerindedonusumsss.pdf",
+  "okundu": false,
+  "belge_tarihi": "bilinmiyor",
+  "ozet": "kdb.gov.tr sunucusu bu dosya için HTTP 500 hatası veriyor (09.12.2026; tarayıcıda ve Firecrawl ile denendi).",
+  "celiskiler": [],
+  "yeni_bilgiler": [],
+  "teyitler": []
+ }
+]

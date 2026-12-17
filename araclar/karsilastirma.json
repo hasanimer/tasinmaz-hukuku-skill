@@ -1,0 +1,363 @@
+[
+ {
+  "key": "emlak-3hd",
+  "kararlar": [
+   {
+    "kunye": "Yargıtay 3. HD E. 2025/1327 K. 2025/4871 (15.10.2025)",
+    "metin_kaynagi": "dejure",
+    "baglanti": "https://app.dejure.ai/dokuman/df5af6ad-7297-4889-8455-975382ad9fd5",
+    "kararin_konusu": "Alıcı temsil yetki sözleşmesini kendi adlarına imzalayan kişilerin gördüğü taşınmazı bir yıl içinde çalışanı oldukları şirketler satın almış; simsar hizmet bedeli için itirazın iptalini istemiştir. Yargıtay, sözleşmenin şirket adına değil şahsen imzalandığını, 'çalışanı/ortağı olunan şirketin satın alması' hâlini kapsayan ücret hükmünün geçerli ve bağlayıcı olduğunu belirterek davayı reddeden kararı eksik inceleme nedeniyle davacı lehine bozmuştur.",
+    "sonuc": "ortusuyor",
+    "farklar": [],
+    "not": "E-8 ilkesinin özü (açık sözleşme hükmü varsa şahsen imzalayanın sorumluluğu bakımından dikkate alınır) gerekçede açıkça var; hatta karar 'dikkate alınabilir'den daha kesin: hükmü geçerli ve bağlayıcı sayıyor. 'Kapsam yorumla değil açık sözleşme metniyle genişletilmelidir' cümlesi kitabın kendi 'Sonuç' çıkarımıdır; kararda bu yönde bir ifade yok, ancak kararın açık hükme dayanmasıyla uyumlu olduğu için fark sayılmadı. Karar nihai olarak ücrete hükmetmiyor, sözleşme çerçevesinde değerlendirme yapılması için bozuyor."
+   },
+   {
+    "kunye": "Yargıtay 3. HD E. 2025/4709 K. 2026/1503 (23.03.2026)",
+    "metin_kaynagi": "dejure",
+    "baglanti": "https://app.dejure.ai/dokuman/493c1b9b-012e-4287-8738-70cd769b905b",
+    "kararin_konusu": "Emlak görme belgesi imzalayan alıcılar belgede yazılı taşınmazlardan birini sonradan doğrudan satın almış; simsar ücret ve cezai şart için itirazın iptalini istemiştir. İlk derece gösterimin ispatlanamadığı gerekçesiyle davayı reddetmiş, BAM imzası inkâr edilmeyen belgeyi yeterli görüp kısmen kabul etmiş, Yargıtay da malikle yazılı sözleşme/yetki bulunmamasının alıcıdan ücret istenmesini etkilemediğini belirterek BAM kararını onamıştır.",
+    "sonuc": "kismen",
+    "farklar": [
+     {
+      "soru": "E-9",
+      "kitaptaki_ilke": "Yer gösterme/emlak görme belgesindeki saf dışı bırakma ve ücret hükümleri somut işlem ve nedensellik bağıyla birlikte değerlendirilmelidir.",
+      "sorun": "Yargıtay gerekçesinde nedensellik bağına ilişkin bir değerlendirme ya da böyle bir ölçüt yok. Daire yalnızca ücret istenen kişiyle yazılı sözleşme bulunmasının yeterli olduğunu, malikin yetki vermemiş olmasının sonucu etkilemediğini söylüyor. Üstelik gösterimin ispatlanamadığı gerekçesiyle verilen ret kararını kaldıran BAM kararı onandığı için karar, ilkedeki 'nedensellik ayrıca aranır' vurgusunu desteklemiyor; imzalı belgeye ağırlık veren aksi yönde bir sonuç içeriyor."
+     },
+     {
+      "soru": "E-17",
+      "kitaptaki_ilke": "Alıcıyla kurulan yazılı ilişki, taşınmazın gösterildiği ve sonradan aynı taşınmazın satın alındığı ispatlandığında önem taşır; gösterim ile işlem arasındaki nedensellik ayrıca kurulmalıdır.",
+      "sorun": "Karar metninde gösterimin ayrıca ispatı ya da gösterim-işlem nedenselliğinin ayrıca kurulması şartı yer almıyor. Davalıların 'taşınmaz bize gösterilmedi, ispat yükü davacıda' yönündeki temyiz itirazı reddedilmiş; BAM'ın 'belgenin sonradan doldurulduğu yazılı delille ispatlanmadı, taşınmazın sözleşme tarihinden sonra gösterilmesi sonucu değiştirmez' gerekçesi onanmıştır. İlkenin ikinci cümlesi bu kararla desteklenmiyor, karar aksine işaret ediyor."
+     },
+     {
+      "soru": "E-39",
+      "kitaptaki_ilke": "Malikin danışmana ayrıca yetki vermemiş olması alıcıyla kurulan yazılı simsarlık ilişkisinin sonuçlarını otomatik ortadan kaldırmaz; ancak taşınmazın gerçekten gösterildiği ve işlemle bağlantı ispatlanmalıdır.",
+      "sorun": "İlk cümle karar gerekçesiyle birebir örtüşüyor. 'Ancak taşınmazın gerçekten gösterildiği ve işlemle bağlantı ispatlanmalıdır' kısmının kararda karşılığı yok; Yargıtay bu yönde bir şart koymamış, gösterimin ispatlanamadığına dayanan ilk derece ret kararının kaldırılmasını onamıştır."
+     }
+    ],
+    "not": "Kararın gerçekten desteklediği ilke: alıcıyla imzası inkâr edilmeyen yazılı belge varsa malikin simsara yetki vermemiş olması ücret talebini engellemez (E-39'un ilk cümlesi; kitabın E-9'da 13. HD kararına bağladığı ilke de aslında bu kararda açıkça geçiyor). Kitap bu kararı üç soruda da nedensellik/ispat şartı için dayanak gösteriyor; oysa karar metni bu şartı içermiyor ve sonuç itibarıyla imzalı belgeyi yeterli sayan BAM kararını onuyor. BAM ayrıca %4'ü %2 ücret + %2 cezai şart olarak ayırıp cezai şartı re'sen indirmiş; bu nokta kitapta kullanılmamış. Komisyon matrahı olarak tapudaki 1.300.000 TL yerine belgede yazılı 4.500.000 TL'nin esas alınmasına yönelik temyiz itirazı da reddedilmiş (E-20 bakımından ilgili olabilir)."
+   },
+   {
+    "kunye": "Yargıtay 3. HD E. 2022/8304 K. 2023/1262 (03.05.2023)",
+    "metin_kaynagi": "dejure",
+    "baglanti": "https://app.dejure.ai/dokuman/8bb8266a-d300-45b0-b26f-28ec58e0103d",
+    "kararin_konusu": "Bir ay süreli, süre bitiminden yedi gün önce yazılı fesih bildirilmezse yenilenen satım aracılık sözleşmesinde malik taşınmazı ilk bir aylık süreden sonra kendisi satmış; simsar ücret ve aynı tutarda cezai şart istemiştir. Yargıtay, yazılı fesih bildirimi ispatlanmadığından sözleşmenin yenilendiğini, satışın sözleşme süresi içinde yapıldığını ve malikin sözleşmedeki münhasırlık/cezai şart hükmü uyarınca ücret ve cezai şarttan sorumlu olacağını belirterek ret kararını bozmuştur.",
+    "sonuc": "kismen",
+    "farklar": [
+     {
+      "soru": "E-12",
+      "kitaptaki_ilke": "...süre ve yenileme mekanizması açık yazılmalı, tüketici işlemlerinde haksız şart denetimi gözetilmelidir.",
+      "sorun": "İlkenin ilk cümlesi (otomatik yenileme hükmü ve yenilenen sürede yapılan satışın ücret ve cezai şart bakımından değerlendirilmesi) kararla örtüşüyor. Ancak 'tüketici işlemlerinde haksız şart denetimi' kısmının kararda karşılığı yok; aksine davalı, yenileme hükmünün matbu ve küçük puntoyla yazıldığını, müzakere edilmediğini ve genel işlem koşulu olarak geçersiz olduğunu savunmuş, Yargıtay (dava tüketici mahkemesi sıfatıyla görülmesine rağmen) bu savunmayı tartışmadan yenileme hükmünü aynen uygulamıştır. Bu kısım kitabın kendi 'uygulama sonucu'dur; karara dayandırılamaz, karar bu yönde bir denetim yapılmadığına örnek teşkil eder."
+     }
+    ],
+    "not": "Karar ilkeden daha kesin: 'değerlendirilmesi gerektiği' değil, sözleşmenin yenilendiğinin kabulü gerektiği ve malikin ücret ile cezai şarttan sorumlu olacağı söyleniyor. Alt derece mahkemeleri alıcının simsar tarafından bulunmadığı, nedensellik bağı olmadığı gerekçesiyle davayı reddetmişti; Yargıtay nedenselliği tartışmadan münhasırlık ihlaline bağlı cezai şart hükmüne (md. 9/B) dayanmıştır. Kitabın E-12 metnindeki 'nedensellik ilkesiyle uyumlu' vurgusu bu kararla desteklenmez. Gerekçede satışı yapan taraf için 'davacılar' yazılmış; bağlamdan davalı kastedildiği anlaşılıyor."
+   },
+   {
+    "kunye": "Yargıtay 3. HD E. 2021/9289 K. 2022/2185 (14.03.2022)",
+    "metin_kaynagi": "dejure",
+    "baglanti": "https://app.dejure.ai/dokuman/b50d7893-d192-4e7d-9deb-7cb976e8b11b",
+    "kararin_konusu": "Komisyon sözleşmesinde satış bedeli 5.000.000 TL yazılı iken taşınmaz münhasırlık hükmüne aykırı biçimde simsar devre dışı bırakılarak tapuda 1.000.000 TL bedelle satılmış; BAM ücret ve cezai şartı tapudaki bedel üzerinden hesaplamıştır. Yargıtay, sözleşmenin bağlayıcılığı ve 'akitle kararlaştırılan komisyon' ifadesi gereği ücret ve cezai şartın sözleşmede yazılı 5.000.000 TL üzerinden belirlenmesi gerektiğini söyleyerek kararı davacı yararına bozmuştur.",
+    "sonuc": "ortusuyor",
+    "farklar": [],
+    "not": "İlkenin karara atfedilen kısmı (komisyon ve cezai şart hesabında sözleşmeyle kararlaştırılan bedelin esas alınması) gerekçede açıkça var. İki nüans: (1) Esas alınan bedel, tarafların gerçekte anlaştığı satış bedeli değil, simsarlık sözleşmesinde yazılı satış (liste) bedelidir; kararda gerçek satış bedelinin tapudakinden farklı olduğuna dair bir tespit yok. Kitabın E-20 sorusu 'tapu bedeli / gerçek işlem bedeli' ayrımını soruyor; karar bu ayrımı değil, münhasırlık ihlalinde sözleşmedeki bedelin esas alınmasını hükme bağlıyor. (2) Sonuç, sözleşmenin 4. maddesindeki münhasırlık ihlaline bağlı özel hükme dayanıyor; her komisyon uyuşmazlığına genellenmesi kararın gerekçesinden geniş olur. 'Danışman tarafları tapuda gerçeğe aykırı bedel göstermeye yönlendiremez' cümlesi kitabın kendi uygulama notudur, kararda geçmez; pratik öneri olduğu için fark sayılmadı."
+   },
+   {
+    "kunye": "Yargıtay 3. HD E. 2022/7926 K. 2023/2760 (17.10.2023)",
+    "metin_kaynagi": "dejure",
+    "baglanti": "https://app.dejure.ai/dokuman/e0674ed3-93ed-4f0a-ae3d-6c1a6bcae77d",
+    "kararin_konusu": "Davacı, taşınmaz sahibi şirketin hisse devrine aracılık ettiğini ileri sürerek e-posta yazışmalarına dayanıp simsarlık ücreti istemiş; ilk derece yazılı şekil yokluğundan, BAM ise gerekçeyi değiştirerek (hisse devrinde yazılı şekil aranmaz, ancak e-postalar faaliyet-sonuç bağını ispata elverişli değil) istinafı esastan reddetmiştir. Yargıtay esasa girmeden, BAM'ın gerekçeyi düzelttiği hâlde yeniden esas hakkında hüküm kurmamasını usule aykırı bularak kararı usulden bozmuş, davacının temyiz itirazlarını incelememiştir.",
+    "sonuc": "kismen",
+    "farklar": [
+     {
+      "soru": "E-48",
+      "kitaptaki_ilke": "Somut uyuşmazlıkta e-posta içerikleri, sonradan gerçekleşen hisse devrinin danışmanın faaliyeti sonucunda kurulduğunu ispata yeterli görülmemiştir; elektronik yazışma faaliyet, müşteri, işlem zincirini göstermelidir.",
+      "sorun": "E-postaların ispata elverişli olmadığı değerlendirmesi Yargıtay'a değil, kararda aktarılan Bölge Adliye Mahkemesi gerekçesine aittir. Yargıtay bu değerlendirmeyi ne benimsemiş ne reddetmiştir: BAM kararını yalnızca usulden (HMK 353/1-b-2 ve 359; gerekçe düzeltildiği hâlde yeniden hüküm kurulmaması) bozmuş ve davacının esasa ilişkin temyiz itirazlarının incelenmesine yer olmadığına karar vermiştir. Dolayısıyla ilke 'Yargıtay 3. HD kararının ilkesi' olarak sunulamaz; dayanılan BAM kararı da bozulmuştur."
+     }
+    ],
+    "not": "Olgular (e-postalar, hisse devri) ve BAM'ın tespiti kitabın özetiyle aynı; sorun atıf düzeyinde. Doğru sunum: 'Kararda aktarılan BAM gerekçesine göre e-postalar ispata elverişli görülmemiş; Yargıtay kararı usulden bozmuş, esası incelememiştir.' BAM ayrıca davalı tarafın e-postaları kabul etmediği için aleyhe delil olamayacağını da söylemiş; kitap bu noktayı kullanmamış. 'Faaliyet, müşteri, işlem zinciri' cümlesi kitabın kendi 'kararın mesajı' yorumudur."
+   },
+   {
+    "kunye": "Yargıtay 3. HD E. 2025/4466 K. 2026/1739 (30.03.2026)",
+    "metin_kaynagi": "dejure",
+    "baglanti": "https://app.dejure.ai/dokuman/cbe02976-6b1c-45e9-9abc-ba984d9df486",
+    "kararin_konusu": "Alıcı, mimari projesinde 7,30 m² olan (ortak alan eklenerek fiilen 53,80 m² kullanılan) bağımsız bölümün internet ilanında 75 m² gösterilerek satıldığını ileri sürüp fazla ödediği bedelin iadesini satıcıdan istemiştir. BAM açık ayıp ve alıcının bilerek alması gerekçesiyle davayı reddetmiş; Yargıtay TBK 244'ün uygulanması gerektiğini, ilanda 75 m² gösteren satıcının yüzölçümü eksikliği için tazminatı fiilen üstlendiğini ve bedel indiriminin nispi metotla hesaplanması gerektiğini belirterek kararı bozmuştur.",
+    "sonuc": "kismen",
+    "farklar": [
+     {
+      "soru": "E-Ö1",
+      "kitaptaki_ilke": "Projedeki yüzölçümü ile ilandaki yüzölçümü arasındaki ciddi fark esaslı nitelik farklılığıdır; satış bedelinde indirim nispi metoda göre belirlenmelidir.",
+      "sorun": "Nispi metotla bedel indirimi kısmı ve olgular (7,30 / 53,80 / 75 m²) kararla örtüşüyor. Ancak karar farkı 'esaslı nitelik farklılığı' olarak nitelendirmiyor; bu ifade ve bu yönde bir ayıp/nitelik tartışması gerekçede yok. Yargıtay'ın dayanağı TBK 244 (taşınmaz satışında yüzölçümü eksikliğinden satıcının sorumluluğu) ve ilanda 75 m² gösteren satıcının eksiklik için tazminatı fiilen üstlenmiş sayılmasıdır. Kitabın nitelendirmesi kararın gerekçesinden farklı bir hukuki temele işaret ediyor."
+     },
+     {
+      "soru": "E-Ö2",
+      "kitaptaki_ilke": "Malik yanlış m² verdiyse de bu danışman lehine önemli unsurdur ancak otomatik kurtuluş sebebi değildir; kontrol imkânı, açık çelişki ve bilginin ilan biçimi değerlendirilir. m² yaklaşımı bu ayrım için de önemlidir.",
+      "sorun": "Kararda emlak danışmanı taraf değildir; ilanı veren ve sorumlu tutulan satıcı maliktir. Malik beyanına güvenen danışmanın sorumluluğu, kontrol imkânı ya da açık çelişki ölçütleri kararda hiç tartışılmamıştır. Kitap kararı burada yalnızca benzetme yoluyla kullanıyor; ilkenin kendisi karardan çıkmaz."
+     }
+    ],
+    "not": "Kitap E-Ö1'de kararın danışmanın tazminat sorumluluğunu doğrudan hükme bağlamadığını kendisi de belirtiyor; bu çekince doğru. Kararın danışmanlar bakımından dolaylı önemi: ilanda beyan edilen m², satıcı bakımından TBK 244/2 anlamında üstlenme sayılmış ve alıcının taşınmazı gezip görmüş olması ile tapu/projeden kontrol imkânı (BAM'ın açık ayıp gerekçesi) sorumluluğu kaldırmamıştır. Davacı dilekçesinde proje alanı 7,5 m² olarak geçer; bilirkişi tespiti 7,30 m²'dir. Karar bozma kararıdır; nihai indirim tutarı belirlenmemiştir."
+   }
+  ]
+ },
+ {
+  "key": "emlak-diger",
+  "kararlar": [
+   {
+    "kunye": "Yargıtay HGK, E. 2014/19-1, K. 2015/1539, T. 10.06.2015",
+    "metin_kaynagi": "dejure",
+    "baglanti": "https://app.dejure.ai/dokuman/202208-3002-5459-20141-20151539-546c20d8-5e45-41f5-9934-4619266c7ef1",
+    "kararin_konusu": "Kiracı adayıyla imzalanan yer gösterme (tellallık) sözleşmesine dayalı komisyon alacağında itirazın iptali davası. Kurul, taşınmaz tellallığı sözleşmesinde malikin imzasının gerekmediğini belirtip, kiralanan yerin sözleşmede gösterilen yer olup olmadığı ve saf dışı bırakma maddesinin şartlarının gerçekleşip gerçekleşmediği araştırılmak üzere direnme kararını bozmuştur.",
+    "sonuc": "kismen",
+    "farklar": [
+     {
+      "soru": "E-3",
+      "kitaptaki_ilke": "Fırsat gösterme simsarlığı ile aracılık etme simsarlığı arasındaki fark özellikle ücret hakkının doğması bakımından önemlidir.",
+      "sorun": "Karar iki faaliyet biçimini yalnızca simsarlığın tanımı içinde sayıyor; aralarındaki farkın ücret hakkının doğumu bakımından önem taşıdığına dair bir değerlendirme metinde yok. Ücret şartları iki tür için ayrım yapılmadan ortak sayılmış."
+     },
+     {
+      "soru": "E-10",
+      "kitaptaki_ilke": "Fırsat gösterme simsarlığında fırsatın sağlanması yeterli olabilirken aracılık etme borcunda tarafları bir araya getirme ve işlem üzerindeki katkı ayrıca önem taşır; iki uç görüş de her olay için doğru değildir.",
+      "sorun": "Türlere göre farklı ücret ölçütü metinde kurulmuyor. Karar yalnızca yerel mahkemenin 'komisyonculuk yer göstermekten ibaret değildir, malik onayı yok' gerekçesini yetersiz bulup sözleşme şartlarının araştırılmasını istiyor; 'iki uç da doğru değil' sonucu bozmanın yönüyle uyumlu ama kitabın çıkarımı, kararın ifadesi değil."
+     },
+     {
+      "soru": "E-38",
+      "kitaptaki_ilke": "Simsarlık faaliyeti fırsat gösterme veya aracılık şeklinde gerçekleşebilir; ücret hakkı buna göre değerlendirilir.",
+      "sorun": "İlk yarı metinde var. 'Ücret hakkı buna göre değerlendirilir' kısmının karşılığı yok; karar nedensellik şartını genel olarak sayıyor ve bu şartın aksinin kararlaştırılabileceğini de ekliyor, kitap bu kaydı anmıyor."
+     },
+     {
+      "soru": "E-1",
+      "kitaptaki_ilke": "Ücret hakkında simsara yüklenen edimin kapsamı ile kurulan asıl sözleşme arasındaki bağlantı belirleyicidir.",
+      "sorun": "Metindeki şart, simsarın faaliyeti ile asıl sözleşmenin kurulması arasındaki nedensellik bağıdır; 'edimin kapsamı'nın belirleyici olduğu yönünde ayrı bir ölçüt kararda geçmiyor. Öz olarak yakın, ifade metinden geniş."
+     }
+    ],
+    "not": "E-13 (faaliyet ile asıl sözleşme arasında sebep bağı) ve E-1/E-38'in ilk cümleleri kararın genel açıklama bölümünde açıkça var. Ancak bunlar öğretiden aktarılan genel açıklamadır; kararın asıl hükmü (malik imzası gerekmez, alıcı/kiracıyla yapılan yazılı sözleşme yeterlidir, saf dışı bırakma maddesinin şartları araştırılmalıdır) kitapta bu karara bağlanan ilkeler arasında yer almıyor. De Jure kaydı esası '2014/1' olarak tutuyor; kurul Hukuk Genel Kurulu, tarih tutuyor."
+   },
+   {
+    "kunye": "Yargıtay 13. HD, E. 2014/324, K. 2014/14668, T. 06.05.2014",
+    "metin_kaynagi": "dejure",
+    "baglanti": "https://app.dejure.ai/dokuman/2e5c3459-e341-4f34-8068-33cdd2aec58f",
+    "kararin_konusu": "Alıcıyla imzalanan yer gösterme taahhütnamesine dayalı komisyon için itirazın iptali davası. Daire, tellallık sözleşmesinin alıcıyla da yapılabileceğini, yazılı olmasının yeterli olduğunu, taşınmazın sözleşmede gösterildiğinin anlaşıldığını belirterek, 'malik yetki vermedi, emek ve katkı yok' gerekçeli ret kararını davacı yararına bozmuş ve ücretin hesaplanıp davanın kabulünü istemiştir.",
+    "sonuc": "kismen",
+    "farklar": [
+     {
+      "soru": "E-17",
+      "kitaptaki_ilke": "Alıcıyla kurulan yazılı ilişki, taşınmazın gösterildiği ve sonradan aynı taşınmazın satın alındığı ispatlandığında önem taşır; gösterim ile işlem arasındaki nedensellik ayrıca kurulmalıdır.",
+      "sorun": "İlk cümle kararla uyumlu. 'Nedensellik ayrıca kurulmalıdır' kısmı bu kararda yok ve kararın yönüyle gerilimli: Daire, yerel mahkemenin 'davacının hiçbir emek ve katkısı yok' tespitine rağmen, geçerli yazılı sözleşme ile taşınmazın sözleşmede gösterilmiş olmasını yeterli sayıp ayrıca nedensellik incelemesi istemeden kabul yönünde bozmuştur."
+     },
+     {
+      "soru": "E-39",
+      "kitaptaki_ilke": "Malikin yetki vermemiş olması alıcıyla kurulan yazılı simsarlık ilişkisinin sonuçlarını otomatik ortadan kaldırmaz; ancak taşınmazın gerçekten gösterildiği ve işlemle bağlantı ispatlanmalıdır.",
+      "sorun": "İlk yarı açıkça destekleniyor. 'İşlemle bağlantı ispatlanmalıdır' şartı metinde yok; Daire gösterimi sözleşmenin ilgili bendinden çıkarmış, davalının 'diğer taşınmazlar sonradan eklendi, kendim buldum' savunmasını ayrıca tartışmamıştır."
+     }
+    ],
+    "not": "E-9 ilkesi (sözleşme alıcıyla da kurulabilir; malikin yetki vermemesi sonucu değiştirmez) metinle tam örtüşüyor. E-17 ve E-39'da kitap bu kararı Yargıtay 3. HD 2025/4709 E., 2026/1503 K. ile birlikte anıyor; nedensellik/bağlantı kaydı muhtemelen o karardan geliyor, bu kararın metninden çıkmıyor."
+   },
+   {
+    "kunye": "Yargıtay 13. HD, E. 2019/5662, K. 2019/11137, T. 11.11.2019",
+    "metin_kaynagi": "dejure",
+    "baglanti": "https://app.dejure.ai/dokuman/f55d3006-d14f-40d5-838c-084d344eeef2",
+    "kararin_konusu": "Malikle yapılan 30 günlük simsarlık sözleşmesinde simsar süre içinde noter ihtarıyla alıcı bulduğunu bildirmiş, malik ise sözleşmeyi feshetmiştir. Daire, satışa davetin süre içinde yapıldığı açık olduğundan malikin satıştan vazgeçtiğinin kabul edilerek sonucuna göre karar verilmesi gerektiğini belirtip ret kararını bozmuştur.",
+    "sonuc": "ortusuyor",
+    "farklar": [
+     {
+      "soru": "E-21",
+      "kitaptaki_ilke": "Keyfî vazgeçme ile kredi çıkmaması, hukuki engel veya objektif kurulamama aynı değildir.",
+      "sorun": "Bu ayrım karar metninde yer almıyor; kitabın kendi eklemesi (kitapta da 'Ancak' başlığıyla ilkeden ayrı verilmiş). Ayrıca karar 'keyfî' nitelemesini kullanmıyor ve alıcının sözleşme şartlarına uygunluğunu kendisi tespit etmiyor: ihtarnamede uygun alıcı bulunduğunun bildirilmesine ve davetin süre içinde yapılmasına dayanıyor; malikin fiyat uyuşmazlığı savunması gerekçede tartışılmamış."
+     }
+    ],
+    "not": "İlkenin özü (simsar süre içinde alıcıyı bulup bildirmişse iş sahibinin vazgeçmesi sözleşmedeki ücret hükmünün değerlendirilmesine engel değildir) kararın bozma gerekçesiyle örtüşüyor. Karar ücrete doğrudan hükmetmiyor, 'vazgeçme benimsenerek sonucuna göre karar verilmesini' istiyor; kitabın 'değerlendirilmesine engel değildir' ifadesi bu ölçüye uygun."
+   },
+   {
+    "kunye": "Yargıtay 13. HD, E. 2008/3543, K. 2008/8902, T. 26.06.2008",
+    "metin_kaynagi": "dejure",
+    "baglanti": "https://app.dejure.ai/dokuman/202209-1316-5950-20083543-20088902-f016977f-c6d4-4aae-bf77-f8a7c6b920b0",
+    "kararin_konusu": "Adi yazılı 'cayma akçesi sözleşmesi' ile kararlaştırılan taşınmaz satışında ödenen pey akçesi ve iki katı iade şeklindeki cezai şartın tahsili istemi. Daire, resmî şekle uyulmadığı için sözleşmenin geçersiz olduğunu, fer'î nitelikteki cezai şartın da istenemeyeceğini, yalnızca ödenen paranın sebepsiz zenginleşme kurallarıyla geri alınabileceğini belirterek kararı bozmuştur.",
+    "sonuc": "ortusuyor",
+    "farklar": [],
+    "not": "E-22 ve E-34'teki ilke cümleleri (geçersiz adi yazılı satış/devir vaadine bağlı cezai şart istenemez; taraflar verdiklerini geri isteyebilir) metinde açıkça var. 'Simsarlık sözleşmesi ile satış sözleşmesi karıştırılmamalıdır' ve 'kapora her durumda yanar bir kural değildir' cümleleri kitabın uygulama sonucudur, kararda geçmez ama kararla çelişmez. Karar simsarlık sözleşmesindeki cezai şartı değil, alıcı ile satışa yetkili kişi arasındaki satış taahhüdünü konu alıyor; E-22'de (danışmanlık sözleşmesindeki cezai şart) dolaylı/karşılaştırma amaçlı kullanılmış."
+   },
+   {
+    "kunye": "İstanbul BAM 14. HD, E. 2021/1303, K. 2024/1484, T. 24.10.2024",
+    "metin_kaynagi": "dejure",
+    "baglanti": "https://app.dejure.ai/dokuman/6b59fbb8-b357-4876-8408-bcf69db046a1",
+    "kararin_konusu": "Şirket ortağı ve müdürü olan gerçek kişinin kendi adına imzaladığı emlak gösterme formuna dayalı komisyon için hem kişiye hem şirkete karşı açılan itirazın iptali davası. Daire, form şirket adına ve temsilen imzalanmadığından şirketin sözleşmenin tarafı olmadığını kabul ederek şirket yönünden davayı pasif husumet yokluğundan reddetmiş, imzalayan gerçek kişi yönünden kısmen kabulü korumuştur.",
+    "sonuc": "ortusuyor",
+    "farklar": [],
+    "not": "E-8 ilkesi kararın gerekçesiyle birebir örtüşüyor: ortak/temsilci olmak tek başına şirketi sorumlu kılmaz, yazılı şekle tabi sözleşmede şirketin taraf sayılması için temsilen imza gerekir. 'İmza bloğunda unvan, temsilci ve temsil sıfatı gösterilmelidir' cümlesi kitabın uygulama sonucudur; kararın formda şirket adına ve temsil açıklamasına yer verilmediği tespitinden türetilmiş, metinle uyumlu. Dikkat: kiralamayı şirket yapmasına rağmen, formdaki 'ortağı olduğu şirket kiralarsa' hükmü nedeniyle imzalayan kişi şahsen sorumlu tutulmuştur."
+   },
+   {
+    "kunye": "İzmir BAM 17. HD, E. 2022/1883, K. 2026/546, T. 03.03.2026",
+    "metin_kaynagi": "dejure",
+    "baglanti": "https://app.dejure.ai/dokuman/5042d3d0-6b9b-4a1d-927d-ea18d72faa4d",
+    "kararin_konusu": "Alıcı, malik ve emlakçının imzaladığı 'alım-satım anlaşması'ndaki %4 hizmet bedeli maddesine dayanarak alıcıya karşı açılan itirazın iptali davası; alıcı tapuda satışın gerçekleşmediğini, yalnız satış vaadi bulunduğunu savunmuştur. Daire, imzası inkâr edilmeyen yazılı sözleşmenin bağlayıcı olduğunu, %4'ün yarısının komisyon yarısının cezai şart niteliğinde olduğunu ve takibin yalnız komisyona ilişkin olduğunu kabul ederek alacağı 20.000 TL'ye indirmiştir.",
+    "sonuc": "kismen",
+    "farklar": [
+     {
+      "soru": "E-21",
+      "kitaptaki_ilke": "Danışman edimini yerine getirmiş, uygun alıcıyı bulup iş sahibine bildirmişse iş sahibinin sonradan keyfî vazgeçmesi ücret/yaptırım hükümlerinin değerlendirilmesine engel değildir.",
+      "sorun": "Somut olayda keyfî vazgeçme tespiti ya da tartışması yok: davalı malik değil alıcıdır, kimin neden vazgeçtiği incelenmemiş, tapu kaydında alıcı lehine satış vaadi şerhi bulunduğu belirtilmiştir. 'Sebepsiz ret hâlinde şart gerçekleşmiş sayılır' düşüncesi yalnızca aktarılan HGK alıntısında genel kural olarak geçiyor. Kararın asıl gerekçesi sözleşmenin bağlayıcılığı ve %4'lük maddenin komisyon/cezai şart olarak ikiye ayrılmasıdır; 'uygun alıcıyı bulup bildirme' unsuru da olayda yok."
+     }
+    ],
+    "not": "Karar, tapuda devir gerçekleşmediği savunmasına rağmen komisyona hükmettiği için E-21'in genel fikrini ('tapu yapılmadı, komisyon yok denilemez') destekliyor; ancak kitabın bu karara atfettiği keyfî vazgeçme ilkesi kararın somut gerekçesi değil. Karar daha çok hizmet bedeli üst sınırı (Yönetmelik m.20) ve hizmet bedeli maddesinin komisyon ile cezai şarta ayrıştırılması bakımından emsal; kitap bu yönünü anmıyor. Kitap bu kararı 13. HD 2019/5662 ile birlikte anıyor; keyfî vazgeçme ilkesinin asıl dayanağı o karar."
+   }
+  ]
+ },
+ {
+  "key": "kentsel",
+  "kararlar": [
+   {
+    "kunye": "Yargıtay 20. HD, E. 2019/6419, K. 2020/2528, T. 07.07.2020",
+    "metin_kaynagi": "dejure",
+    "baglanti": "https://app.dejure.ai/dokuman/a3508d34-2a5b-4bb9-b96e-b99b87f971d3",
+    "kararin_konusu": "Bir kat malikinin balkonunu büyüterek ortak alana taşması nedeniyle açılan projeye aykırılığın eski hale getirilmesi davası. Yerel mahkeme KMK 19 uyarınca 4/5 yazılı muvafakat bulunduğu gerekçesiyle davayı reddetmiş; Daire, tüm malikleri gösteren tapu kayıtları, hisseli bölümlerde vekâletnameler ve asıl mimari proje getirtilmeden, muvafakat sayısı da dosyayla doğrulanmadan karar verildiği için eksik incelemeden bozmuştur.",
+    "sonuc": "ortusuyor",
+    "farklar": [
+     {
+      "soru": "K-47",
+      "kitaptaki_ilke": "4/5 hesabı bağımsız bölüm sayısının veya arsa payının çoğunluğu değildir.",
+      "sorun": "Karar, birden çok bağımsız bölümü olan malikin tek oya sahip olacağını söylüyor; bundan bölüm sayısının esas alınmadığı çıkıyor. Arsa payı ise karar metninde hiç geçmiyor; arsa payı çoğunluğunun aranmadığı sonucu kitabın çıkarımıdır, kararın açık ifadesi değildir."
+     },
+     {
+      "soru": "K-47",
+      "kitaptaki_ilke": "Bir bağımsız bölümün birden fazla paydaşı varsa bölüm bir temsilciyle temsil edilir.",
+      "sorun": "Öz olarak metinde var; ancak karar temsilcinin paydaşlarca vekâlet verilerek belirlenmesini arıyor ve bozma nedenlerinden biri bu vekâletnamelerin dosyada bulunmaması. İlke satırında vekâlet koşulu yok (kitabın K-47 gövde metninde temsil belgesi vurgusu mevcut)."
+     }
+    ],
+    "not": "İlkenin özü (bir malik bir oy, paylı bölümde tek temsilci, KMK 19 rızasının KMK 31 kurul kararından farklı olması) kararda açıkça yer alıyor. Kitap, uyuşmazlığın güçlendirme değil projeye aykırı tadilat ve yazılı muvafakat olduğunu kendisi belirtmiş; bu tespit metinle uyumlu. Kararda ayrıca ilkede yer almayan iki nokta var: 4/5 rıza mimari projede oybirliği gerektiren esaslı değişiklikleri kapsamaz ve muvafakat sonradan (dava açıldıktan sonra da) verilebilir."
+   },
+   {
+    "kunye": "Yargıtay 20. HD, E. 2017/3331, K. 2018/7306, T. 13.11.2018",
+    "metin_kaynagi": "dejure",
+    "baglanti": "https://app.dejure.ai/dokuman/54a9c84e-09ee-4b0e-b774-ce4388dff4dc",
+    "kararin_konusu": "Riskli yapı şerhi bulunan binada bir kat malikinin, 6306 sayılı Kanun kapsamında güçlendirmenin mümkün olduğunun tespiti ve güçlendirmeye izin verilmesi istemiyle açtığı dava. Yerel mahkeme bilirkişi raporlarına dayanarak davayı reddetmiş; Daire, raporlar arasında çelişki bulunduğu ve güçlendirmenin mümkün olup olmadığı konusunda yeterli değerlendirme yapılmadığı gerekçesiyle bozmuştur.",
+    "sonuc": "kismen",
+    "farklar": [
+     {
+      "soru": "K-49",
+      "kitaptaki_ilke": "Raporların dayandığı veri, hesap ve varsayımlar karşılaştırılmalıdır.",
+      "sorun": "Karar metninde böyle bir yöntem tarifi yok. Daire yalnızca raporların çeliştiğini ve yeterli değerlendirme yapılmadığını tek cümleyle saptayıp bozmuş; çelişkinin nasıl giderileceğine, hangi unsurların karşılaştırılacağına dair bir açıklama içermiyor. Bu kısım kitabın kendi yöntem önerisidir."
+     },
+     {
+      "soru": "K-49",
+      "kitaptaki_ilke": "Denetlenebilir teknik değerlendirme ihtiyacı.",
+      "sorun": "'Denetlenebilir' nitelemesi kararda geçmiyor; metindeki ifade yeterli değerlendirme yapılmadığıdır. Anlam yakın ama kararın sözü daha dar."
+     }
+    ],
+    "not": "Konu aynı (güçlendirme uyuşmazlığında çelişkili bilirkişi raporları) ve bozma nedeni kitabın vurguladığı çelişki ile yetersiz değerlendirme. Karar çok kısa gerekçeli olduğundan yalnızca 'çelişkili ve yetersiz raporla hüküm kurulamaz' önermesine dayanak yapılabilir; karşılaştırma yöntemi için dayanak gösterilemez. Kitap ilkeyi 'kitaptaki önemi' diye sunduğu için kararı daha çok örnek olarak kullanıyor."
+   },
+   {
+    "kunye": "Danıştay 4. Daire, E. 2024/2534, K. 2025/2509, T. 22.04.2025",
+    "metin_kaynagi": "dejure",
+    "baglanti": "https://app.dejure.ai/dokuman/798a3456-bcfe-4782-8f77-c488dfa1d5dc",
+    "kararin_konusu": "6306 sayılı Kanun uyarınca 2/3 çoğunluk kararına katılmayan paydaşların arsa paylarının açık artırmayla satışına ve bedel tespitine ilişkin belediye işlemlerinin iptali davası. İdare mahkemesi bilirkişinin bulduğu birim değerin idarenin değerinden yüksek olması nedeniyle işlemleri iptal etmiş, istinaf reddedilmiş; Danıştay, bilirkişinin başka mahkeme dosyalarından aldığı emsal satışların tapu bilgilerinin teyit için dosyaya sunulmadığı gerekçesiyle eksik incelemeden oyçokluğuyla bozmuştur.",
+    "sonuc": "kismen",
+    "farklar": [
+     {
+      "soru": "K-72",
+      "kitaptaki_ilke": "İmar, konum, tarih ve hukuki özelliklerin benzerliği incelenmelidir.",
+      "sorun": "Çoğunluk gerekçesinde emsallerin imar, konum, tarih veya hukuki nitelik bakımından benzerliğine ilişkin hiçbir değerlendirme yok. Bozma nedeni salt belge eksikliği: emsal satışlara ait tapu kayıtlarının dosyada bulunmaması. Konum, imar durumu gibi değer etkenleri yalnızca karşı oyda, idarenin değerleme raporunu savunmak için sayılıyor."
+     },
+     {
+      "soru": "K-72",
+      "kitaptaki_ilke": "Emsallerin hangi teknik gerekçelerle karşılaştırıldığı önemlidir.",
+      "sorun": "Karar emsallerin karşılaştırma gerekçesini değil, emsal satış verisinin doğrulanabilirliğini (tapu kayıtlarıyla teyit) sorun ediyor. Hatta metin, bilirkişi raporunda emsal taşınmazların ayrıntılı bilgilerine ve satış tarihlerine yer verildiğini kabul ediyor."
+     },
+     {
+      "soru": "K-72",
+      "kitaptaki_ilke": "Yalnız başka taşınmaz için daha yüksek rakam göstermek yeterli değildir.",
+      "sorun": "Kararda bu yönde bir ifade yok. Uyuşmazlıkta daha yüksek değeri malik değil mahkemenin atadığı bilirkişi bulmuş; Danıştay bu değeri esastan yetersiz saymamış, yalnızca dayanak belgelerin getirtilmesini ve gerekirse ek rapor alınmasını istemiştir."
+     }
+    ],
+    "not": "Konu aynı (pay satış bedeline itiraz, emsal satışlar, bilirkişi raporu) ve karar emsale dayalı değer tespitinin denetlenmesi gerektiğini gösteriyor; ancak karardan çıkan gerçek kural 'emsal satışlar tapu kayıtlarıyla belgelenip dosyaya alınmalıdır' şeklindedir. Kitap kararı emsal karşılaştırılabilirliği için örnek olarak anıyor; dilekçede karşılaştırılabilirlik ölçütlerine dayanak yapılırsa metin bunu taşımaz. Karar oyçokluğuyla verilmiş, biri gerekçe yönünden (davanın reddi gerektiği), diğeri onama yönünde iki karşı oy var. BİM kararı bozulup dosya geri gönderilmiştir; nihai sonuç değildir."
+   },
+   {
+    "kunye": "Danıştay 4. Daire, E. 2023/13780, K. 2024/1815, T. 14.03.2024",
+    "metin_kaynagi": "dejure",
+    "baglanti": "https://app.dejure.ai/dokuman/2e8cca19-d817-4624-8b94-77839e55a6ac",
+    "kararin_konusu": "Riskli yapıda 2/3 çoğunluk kararına katılmayan malikin payının açık artırmayla satılacağına ilişkin belediye işleminin iptali davası. İdare mahkemesi, çoğunluğun dayandığı tevhit işlemi yargı kararıyla iptal edildiği için arsa payı karşılığı inşaat sözleşmesinin geçerliliği kalmadığını kabul ederek işlemi iptal etmiş, istinaf reddedilmiş; Danıştay, kat irtifakı kurulması ve üçüncü kişilere satışlar nedeniyle tevhidin geri alınmasının fiilen imkânsız olduğunu gözeterek, satış değerinin mevzuata uygun belirlenip belirlenmediğinin SPK lisanslı uzmanlardan oluşan bilirkişi heyetine incelettirilmesi gerektiği gerekçesiyle oyçokluğuyla bozmuştur.",
+    "sonuc": "ortusuyor",
+    "farklar": [
+     {
+      "soru": "K-74, K-129",
+      "kitaptaki_ilke": "Dayanak tevhit işleminin iptali, sonraki pay satışını her durumda ortadan kaldırmaz / her durumda geçersiz kılmaz.",
+      "sorun": "Karar bunu genel kural olarak söylemiyor; somut olayda iptal kararının uygulanmasında fiili imkânsızlık bulunması nedeniyle salt tevhidin iptaline dayanan iptal gerekçesini yeterli görmüyor. Genelleme kitabın çıkarımıdır; kitap 'sonuç somut işlem zincirine göre belirlenir' kaydını koyduğu için metinle çelişmiyor, yalnızca metinden biraz geniş."
+     },
+     {
+      "soru": "K-74, K-129",
+      "kitaptaki_ilke": "Payın satış değeri SPK lisanslı uzman bilirkişi heyetiyle incelenmelidir.",
+      "sorun": "Metinle uyumlu; ancak karar incelemenin, aynı paya ilişkin önceki iptal kararının gerekçesi ile satış tarihleri arasındaki değer artışı dikkate alınarak yapılmasını istiyor. K-129 değer artışını anıyor, K-74 satırında bu unsur ve önceki mahkeme kararlarının gözetilmesi eksik."
+     }
+    ],
+    "not": "İlkenin bütün ana unsurları (kat irtifakı, üçüncü kişilere satış, geri dönüşte fiili imkânsızlık, SPK lisanslı bilirkişi heyeti, BİM kararının bozulması) karar metninde açıkça var. Karar oyçokluğuyla verilmiş; karşı oy onama yönünde. Fiili imkânsızlık bilgisi dosyaya davalı yanındaki müdahilin sunduğu tapu bölge müdürlüğü yazısıyla girmiş. De Jure kaydında tür 'danistay/vergi' görünüyor, metin ise idari dava dairesi kararına ilişkin; künye alanları tutuyor. Sonuç bozmadır, davanın esası hakkında nihai hüküm değildir."
+   },
+   {
+    "kunye": "Yargıtay İçtihatları Birleştirme BGK, E. 2024/1, K. 2025/2, T. 16.05.2025",
+    "metin_kaynagi": "dejure",
+    "baglanti": "https://app.dejure.ai/dokuman/7a558772-64cf-42bc-95db-7d4d13eedb90",
+    "kararin_konusu": "Arsa payı karşılığı inşaat sözleşmesi uyarınca tapuda yükleniciye devredilen paylardan üçüncü kişilerin mülkiyet veya ipotek edinmesinden sonra sözleşmenin geçersizliğinin tespiti ya da geriye etkili feshi hâlinde üçüncü kişinin iyiniyet iddiasının dinlenip dinlenmeyeceği. Kurul oybirliğiyle, 'avans tapu' içtihadından dönerek iyiniyet iddiasının dinlenmesine, kötüniyet ispatlanmadıkça mülkiyet veya ipotek hakkının korunmasına, iyiniyetli olmadığı anlaşılan üçüncü kişiden ise taşınmazın arsa sahibine dönebileceğine karar vermiştir.",
+    "sonuc": "ortusuyor",
+    "farklar": [
+     {
+      "soru": "K-99, K-105",
+      "kitaptaki_ilke": "Koruma yalnız tüketicilere özgülenmemiştir / yalnız tüketiciye özgü değildir.",
+      "sorun": "Karar metninde tüketici kavramı hiç geçmiyor. Kararın 'üçüncü kişi' demesi ve tüketici ayrımı yapmaması nedeniyle önerme doğru, ancak kararın bu konuda açık bir tespiti yok; kitabın çıkarımıdır. Karara 'tüketiciye özgülemediğini belirtmiştir' biçiminde atıf yapılmamalı."
+     },
+     {
+      "soru": "K-103",
+      "kitaptaki_ilke": "Kötü niyet yakın ilişki, düşük bedel/ödeme hareketleri, devir zinciri, sicil ve bildirimler gibi somut olgularla ortaya konur.",
+      "sorun": "Kararın saydığı fiili karineler: küçük bir araştırmayla gerçek durumu öğrenebilme, yüklenici ile edinen arasında yakın akrabalık veya yakın ilişki, malın kısa sürede ya da düşük bedelle el değiştirmesi. 'Ödeme hareketleri' ve 'bildirimler' metinde yok; kitabın eklemesidir. Ayrıca karar, ispat yükünün kötüniyeti iddia eden arsa sahibinde olduğunu açıkça söylüyor; ilke satırında bu yok."
+     },
+     {
+      "soru": "K-104",
+      "kitaptaki_ilke": "Devrin inşaat sözleşmesine dayandığının sicile yansıtılması (sözleşme şerhi) önem taşır.",
+      "sorun": "Öz olarak var, ama kararın ifadesi daha kesin ve farklı terimle: arsa sahibi, devrin sözleşme nedeniyle yapıldığını tapunun beyanlar hanesine şerh vererek üçüncü kişilerin iyiniyet iddialarını bertaraf edebilir. TMK 1009'daki sözleşme şerhi ise kararın açıklayıcı bölümünde ayrıca anılıyor. Kitap ikisini 'sözleşme şerhi' altında birleştirmiş; karar beyanlar hanesinden söz ediyor."
+     },
+     {
+      "soru": "K-106",
+      "kitaptaki_ilke": "Banka ipoteği iyi niyet, alacağın geçerliliği ve sıra koşullarıyla korunabilir.",
+      "sorun": "İpoteğin korunması hüküm fıkrasında ve gerekçede açık; teminat altındaki alacak geçerli değilse ipoteğin kazanılamayacağı da metinde var. 'Sıra koşulu' ise ipotek için ayrı bir koşul olarak sayılmıyor; yalnızca güven ilkesinin tanımında hakkın tescilden anlaşılan sırada kazanılacağı belirtiliyor. 'Banka' kararın yeni hükmünde özel olarak anılmıyor (yalnız terk edilen eski uygulama anlatılırken geçiyor)."
+     },
+     {
+      "soru": "K-91",
+      "kitaptaki_ilke": "Mevcut geçerli malik ipoteğini silmez, yüklenicinin aykırılığını meşrulaştırmaz.",
+      "sorun": "Kararda bu iki tespit yok. Karar yalnızca arsa sahibinin güvenceyi ipotek veya şerhle sağlayabileceğine değiniyor; malik lehine ipoteğin akıbeti ve yüklenicinin sorumluluğu kararın konusu dışında. Kitabın (makul) çıkarımıdır."
+     },
+     {
+      "soru": "K-100",
+      "kitaptaki_ilke": "Yüklenicinin ifa borcu sürer.",
+      "sorun": "Karar metninde karşılığı yok; kararın konusu yalnızca üçüncü kişinin kazanımıdır. 'Avans tapu yaklaşımının terk edilmesi' ve 'TMK 1023'ün merkeze alınması' kısımları ise metinde açıkça var."
+     },
+     {
+      "soru": "K-112, K-113",
+      "kitaptaki_ilke": "6306 m. 6/14 kapsamındaki resen fesihte de koşulları oluşan iyi niyetli aynî hak korunabilir.",
+      "sorun": "Hüküm fıkrası 'sözleşmenin geçersizliğinin tespiti veya geriye etkili olarak feshedilmesi' hâliyle sınırlı; 6306'daki özel resen fesih usulü kararda hiç anılmıyor. Üstelik karar, bu sözleşmelerin karşı taraf kabul etmedikçe tek taraflı beyanla sona ermeyeceğini, mahkeme kararı gerektiğini belirtiyor. İçtihadın resen fesihe uygulanması TMK 1023 genel hüküm olduğu için savunulabilir, ama kararın doğrudan kapsamı değil, kitabın kıyasıdır."
+     },
+     {
+      "soru": "K-98",
+      "kitaptaki_ilke": "Geriye etkili fesih imkânı kalkmamıştır.",
+      "sorun": "Karar bunu açık bir tespit olarak söylemiyor; geriye etkili feshi (sözleşmeden dönmeyi) veri kabul edip sonucunu üçüncü kişi bakımından sınırlıyor. Önerme kararla uyumlu, ancak kararın sözü değil, örtülü sonucudur."
+     }
+    ],
+    "not": "Doğrudan sınanabilen ilkeler metinde açıkça karşılanıyor: iyiniyet iddiasının dinlenmesi ve mülkiyet/ipoteğin korunması (hüküm fıkrası), TMK 1023'ün esas alınması ve avans tapu içtihadından dönülmesi (gerekçe), korumanın otomatik olmaması ve kötüniyette taşınmazın arsa sahibine dönebilmesi (hüküm fıkrası), beş koşul (IV-D bölümü, a-e bentleri), iyiniyetin tescil isteminin yevmiyeye kaydı anında aranması, belgelerle çelişkiyi bilen ya da şüphelenip incelemeyenin iyiniyet ileri sürememesi, kişisel hak sahibinin korunmaması (K-99 ve K-105'teki 'belge sahibi kendiliğinden malik olmaz' bunun karşılığı), kademeli devirde de aynı esas (K-108), TMK 1009 şerhinin sonraki hak sahiplerine karşı etkisi (K-109). Beş koşul ve yevmiye anı kararın öğretiye dayanan açıklayıcı bölümünde yer alıyor, yevmiye anı ayrıca gerekçede tekrarlanıyor. K-107, K-109, K-114, K-116 ve K-118'deki pratik öneriler talimat gereği fark sayılmadı. Karar oybirliğiyle ve birinci toplantıda verilmiş. De Jure metni iki parçada okundu (toplam yaklaşık 57 bin karakter); karşı oy yok."
+   },
+   {
+    "kunye": "Yargıtay İçtihatları Birleştirme BGK, E. 1983/3, K. 1984/1, T. 25.01.1984",
+    "metin_kaynagi": "dejure",
+    "baglanti": "https://app.dejure.ai/dokuman/7717d12e-b508-42ef-a5a5-e20cadfca1b6",
+    "kararin_konusu": "İnşaat sözleşmesinde yüklenicinin kendi kusuruyla işi süresinde bitirmeyerek temerrüde düşmesi üzerine iş sahibinin feshinin hangi sonuçları doğuracağı konusundaki HGK ile 15. HD arasındaki içtihat aykırılığı. Kurul, uyuşmazlığın kural olarak eski BK 106-108 çerçevesinde çözüleceğine, ancak olayın niteliği ve özelliğinin haklı gösterdiği durumlarda MK 2 gözetilerek feshin ileriye etkili sonuç doğuracağına çoğunlukla karar vermiştir.",
+    "sonuc": "ortusuyor",
+    "farklar": [
+     {
+      "soru": "K-98",
+      "kitaptaki_ilke": "Olayın özellikleri ve dürüstlük kuralı gerektiriyorsa ileriye etkili sona ermeyi kabul eder.",
+      "sorun": "Öz olarak metinde var; ancak ilke satırı kararın kural-istisna yapısını göstermiyor. Karara göre kural BK 106-108 (geriye etkili sonuç) uygulanmasıdır; ileriye etki, bu hükümlerin adalete aykırı sonuç doğuracağı istisnai durumlar içindir ve belirleyici ölçüt yapının tamamlanan kısmının kapsamıdır. Karar ayrıca yalnızca yüklenicinin kusurlu temerrüdü nedeniyle iş sahibinin feshi hâline ilişkindir; ilke bu sınırı belirtmiyor."
+     },
+     {
+      "soru": "K-98",
+      "kitaptaki_ilke": "Tamamlanmış işin karşılığı ve yüklenicinin hak ettiği bölüm değerlendirilir.",
+      "sorun": "Kararın ifadesi, ileriye etkili fesihte yüklenicinin kısmi ifasının bedelini isteyebileceği, iş sahibinin de yüklenicinin kusurundan doğan tüm zararını talep edebileceğidir. 'Hak ettiği bölüm' (bağımsız bölüm verilmesi) sözü hüküm fıkrasında geçmiyor; bunun bedel olarak mı pay olarak mı karşılanacağı gerekçeli muhalefet şerhinde tartışılıyor. İlkede iş sahibinin tazminat hakkı da anılmıyor."
+     }
+    ],
+    "not": "Kitabın gövde metni (K-98) 'her uyuşmazlıkta otomatik uygulanacak tek bir inşaat yüzdesi yoktur' diyerek kararla uyumlu; karar da oran vermiyor, %80-90 gibi oranlar yalnızca muhalefet şerhinde geçiyor. Karar üçüncü toplantıda çoğunlukla alınmış; gerekçe yönünden bir muhalefet şerhi ve ayrıca karşı oy yazısı var. De Jure'de aynı künyeyle iki kayıt bulunuyor: tam tarihli olan (bu bağlantı) okundu; diğeri 'Büyük Genel Kurulu' adıyla ve yalnız yıl (1984) bilgisiyle kayıtlı. Metnin gerekçe ve sonuç bölümü ile muhalefet şerhinin tamamı okundu; sondaki karşı oy yazısının devamı (yaklaşık 18 bin karakter) okunmadı, karşılaştırmayı etkilemiyor. 2025/2 sayılı İBK da bu kararı aynı içerikle özetliyor."
+   }
+  ]
+ }
+]

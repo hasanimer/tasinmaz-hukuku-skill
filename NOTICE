@@ -1,0 +1,42 @@
+Taşınmaz Hukuku Skill'i (tasinmaz-hukuku-skill) — Kaynak, Telif ve İzin Bildirimi
+
+1. Kod, Betikler ve Skill Altyapısı
+Bu depodaki Python betikleri (araclar/, skills/tasinmaz-hukuku/scripts/),
+skill yönergeleri (skills/tasinmaz-hukuku/SKILL.md), yardımcı dokümantasyon
+ve yapılandırma dosyaları LICENSE dosyasında yer alan MIT Lisansı ile
+yayımlanmıştır.
+
+2. Kaynak Kitaplar ve Bölüm Metinleri (Telif Hakkı Eser Sahibine Aittir)
+Aşağıdaki eserlerin telif hakkı Av. Ali Güvenç Kiraz'a (https://x.com/agkiraz)
+aittir ve MIT Lisansı kapsamı dışındadır:
+
+- "Yargı Kararları Işığında 50 Soruda Emlak Danışmanlığı"
+- "A'dan Z'ye Kentsel Dönüşüm: Pratik Bilgiler"
+
+İlgili dosyalar:
+- kaynak/50-soruda-emlak-danismanligi.pdf
+- kaynak/50-soruda-emlak-danismanligi.md
+- kaynak/adan-zye-kentsel-donusum.pdf
+- kaynak/adan-zye-kentsel-donusum.md
+- skills/tasinmaz-hukuku/references/emlak/
+- skills/tasinmaz-hukuku/references/kentsel/
+
+Bu kitaplar, eser sahibi Av. Ali Güvenç Kiraz tarafından herkese açık ve
+ücretsiz olarak sunulmuş olup, yazarın 17.12.2026 tarihli açık izniyle;
+ticari amaç gütmeden, ücretsiz ve eser sahibi ile kitaplara kaynak
+gösterilmesi koşuluyla bu depoda paylaşılmaktadır.
+
+Bu metinlerden yararlanırken veya türetilmiş yanıtlar üretirken Av. Ali
+Güvenç Kiraz'ın adı ve ilgili kitabın adı kaynak olarak gösterilmelidir.
+
+3. Resmî Mevzuat ve Kamu Kurumu Belgeleri
+skills/tasinmaz-hukuku/references/mevzuat/ ve references/kdb-belgeleri.md
+altındaki özetler ile dönüşümler; Resmî Gazete, mevzuat.gov.tr, TKGM ve
+Kentsel Dönüşüm Başkanlığı (kdb.gov.tr) kaynaklarına dayanır (5846 sayılı
+Fikir ve Sanat Eserleri Kanunu m.31). Resmî metinlerin güncel aslı her
+zaman ilgili resmî kaynaklardan teyit edilmelidir.
+
+4. Hukuki Görüş Değildir
+Bu depodaki bilgi, özet ve skill çıktıları genel bilgilendirme amaçlıdır;
+somut olay bakımından hukuki görüş veya avukatlık danışmanlığı yerine
+geçmez.

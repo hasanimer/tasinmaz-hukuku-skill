@@ -1,0 +1,48 @@
+name: Mevzuat veya tutar güncellemesi
+description: Yeni Resmî Gazete değişikliği, güncel kira yardımı / kredi tutarı veya yeni yargı kararı bildir
+title: "[Güncelleme] "
+labels: ["mevzuat-guncellemesi"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Kitap metinleri özgün hâliyle korunur; yeni mevzuat, tutar ve karar güncellemeleri başvuru dosyalarına kaynağı ve tarihiyle eklenir. Lütfen müvekkil veya gerçek dosya bilgisi paylaşmayın.
+  - type: dropdown
+    id: alan
+    attributes:
+      label: İlgili alan
+      options:
+        - 6306 sayılı Kanun / Uygulama Yönetmeliği
+        - Taşınmaz Ticareti Hakkında Yönetmelik / EİDS / Güvenli Ödeme Sistemi
+        - Kira yardımı, Yarısı Bizden veya kredi tutarları / süreleri
+        - Yargı kararı / içtihat güncellemesi
+        - İstanbul İmar Yönetmeliği / diğer mevzuat
+    validations:
+      required: true
+  - type: input
+    id: kaynak
+    attributes:
+      label: Resmî kaynak ve tarih
+      description: Resmî Gazete tarihi/sayısı, KDB duyurusu veya resmî bağlantı
+      placeholder: "Örn. RG 15.01.2027, sayı ..., https://www.resmigazete.gov.tr/..."
+    validations:
+      required: true
+  - type: input
+    id: etkilenen
+    attributes:
+      label: Etkilenen soru kimliği veya dosya (varsa)
+      placeholder: "Örn. K-168, E-43, references/sureler-oranlar.md"
+  - type: textarea
+    id: ozet
+    attributes:
+      label: Değişikliğin özeti
+      description: Eski kural/tutar ile yeni düzenleme arasındaki farkı kısaca özetleyin.
+    validations:
+      required: true
+  - type: checkboxes
+    id: gizlilik
+    attributes:
+      label: Gizlilik onayı
+      options:
+        - label: Bu bildirimde müvekkil adı, T.C. kimlik no, açık adres, dosya no veya kişisel veri bulunmadığını onaylıyorum.
+          required: true
