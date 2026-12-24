@@ -8,7 +8,7 @@
 |---|---|---|
 | Yargı Kararları Işığında 50 Soruda Emlak Danışmanlığı | 50 soru, 20 uygulama örneği, TBK m.520-525, Taşınmaz Ticareti Hakkında Yönetmelik tam metni, EİDS (16 soru) | 01.10.2026 tarihli RG 33387 işlenmiş |
 | A'dan Z'ye Kentsel Dönüşüm: Pratik Bilgiler | 219 soru, özet kartları ve 12 uygulama vakası | Mevzuat kontrolü: 20.10.2026 |
-| Ek mevzuat ve KDB / TKGM doğrulamaları | 6306 Uygulama Yönetmeliği, Planlı Alanlar ve İstanbul İmar Yönetmelikleri konsolide tam metinleri, 2026 formları (Ek-12, Ek-13), KDB belgeleri, 7579 s.K., 6585 m.18 (2027 cezaları), AYM E.2026/22 (3194 m.18/14), Güvenli Ödeme Sistemi | Teyit: 17.12.2026 |
+| Ek mevzuat ve KDB / TKGM doğrulamaları | 6306 Uygulama Yönetmeliği, Planlı Alanlar ve İstanbul İmar Yönetmelikleri konsolide tam metinleri, 2026 formları (Ek-12, Ek-13), KDB belgeleri, 7579 s.K., 6585 m.18 (2027 cezaları), AYM E.2026/22 (3194 m.18/14), Güvenli Ödeme Sistemi | Teyit: 17.12.2026; Planlı Alanlar İmar Yönetmeliği 24.12.2026 RG 33470 |
 
 > **Kaynak ve izin.** Kitap metinlerinin telif hakkı eser sahibi **[Av. Ali Güvenç Kiraz](https://x.com/agkiraz)**'a aittir. Her iki kitap da yazar tarafından [herkese açık ve ücretsiz olarak sunulmuş](https://x.com/agkiraz/status/2133445554021503160) olup, yazarın 17.12.2026 tarihli açık izniyle ticari amaç gütmeden, ücretsiz ve kaynak gösterilerek paylaşılmaktadır (ayrıntı için [NOTICE](NOTICE)). Skill yanıtlarında kitaptan uzun alıntı yapılmaz; özetlenir, eser sahibi ve soru numarası kaynak gösterilir.
 
@@ -98,7 +98,7 @@ skills/tasinmaz-hukuku/
     karar-derlemeleri.md        Haricî karar-derlemeleri konu haritası ve atıf/doğrulama kuralları
     mevzuat.md                  Dayanak mevzuat, değişiklik tarihleri, resmî bağlantılar
     legaluga-araclari.md        Hangi ihtiyaç için hangi araç, bilinen boşluklar
-    mevzuat/                    6306 Uygulama, Planlı Alanlar ve İstanbul İmar Yönetmelikleri konsolide tam metinleri; 2026 formları (Ek-12, Ek-13), 7579 s.K. ve Güvenli Ödeme Sistemi notları
+    mevzuat/                    6306 Uygulama, Planlı Alanlar ve İstanbul İmar Yönetmelikleri konsolide tam metinleri; Planlı Alanlar 24.12.2026 ek notu; 2026 formları (Ek-12, Ek-13), 7579 s.K. ve Güvenli Ödeme Sistemi notları
     kdb-belgeleri.md            KDB resmî belgeleriyle karşılaştırma (kira yardımı, Yarısı Bizden, faiz desteği, 6/A, 15/A)
     dis-kaynaklar.md            Kitap dışı uygulamacı notları (elle düzenlenir)
 araclar/                        Üretim betikleri
@@ -141,7 +141,7 @@ Kimlikler: `K-<n>` kentsel dönüşüm sorusu (1-219; soru numarası kitap sayfa
 ## Bilinen sınırlar
 
 - **Güvenli Ödeme Sistemi:** Yönetmelik ve TKGM'nin 30.11.2026 yazısı 01.12.2026 başlangıcıyla zorunlu çerçeve kurarken, Ticaret Bakanlığı'nın 30.11.2026 duyurusunda ilk aşamada isteğe bağlı kullanım bildirilmiştir; kapsam dışı satışlar yayımlanmayan bir protokolle belirleniyor. Somut işlemde Web-tapu ekranına bakılmalı ve güncellik `resmi_gazete_ara` ile denetlenmelidir.
-- **Yönetmelik metni:** 6306 Uygulama Yönetmeliği, Taşınmaz Ticareti Hakkında Yönetmelik, Planlı Alanlar İmar Yönetmeliği ve İstanbul İmar Yönetmeliği (Bedesten `KKY` türü) için tam metinler skill içinde doğrudan yer alır; güncellik `resmi_gazete_ara` ile denetlenir (17.12.2026 itibarıyla teyit edildi).
+- **Yönetmelik metni:** 6306 Uygulama Yönetmeliği, Taşınmaz Ticareti Hakkında Yönetmelik, Planlı Alanlar İmar Yönetmeliği ve İstanbul İmar Yönetmeliği (Bedesten `KKY` türü) için tam metinler skill içinde doğrudan yer alır; güncellik `resmi_gazete_ara` ile denetlenir (17.12.2026; Planlı Alanlar İmar Yönetmeliği 24.12.2026 RG 33470, kademeli yürürlük 1/1/2027, 1/7/2027 ve 1/1/2028).
 - **Kitapta olmayan usul bilgileri** (icra itiraz süresi, arabuluculuk şartı, hakem heyeti sınırı) hafızadan yazılmaz; Legaluga'dan getirilir.
 - **Yıla bağlı tutarlar** (kira yardımı, Yarısı Bizden, kredi limiti, yapı yaklaşık maliyeti) her yıl değişir; çekirdek tablodaki tutarlar kitabın kontrol tarihine göredir.
 - Otomatik üretilen tablolarda örneklem hata oranı yaklaşık %4-5 bulundu ve düzeltildi; taranmayan satırlarda benzer hata kalmış olabilir. **Hukuki görüş değildir;** somut dosyada tapu kaydı, sözleşme ve tebligat tarihleri görülmeden kesin sonuç bildirilmez.

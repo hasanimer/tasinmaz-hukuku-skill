@@ -16,8 +16,9 @@ Bu depo, Av. Ali Güvenç Kiraz'ın iki kitabının (emlak danışmanlığı, ke
 |---|---|
 | `skills/tasinmaz-hukuku/SKILL.md` | Elle. Frontmatter `description` 1024 karakteri geçmemeli |
 | `references/legaluga-araclari.md`, `references/karar-derlemeleri.md` | Elle |
-| `references/mevzuat/6306-uygulama-yonetmeligi.md`, `planli-alanlar-imar-yonetmeligi.md`, `istanbul-imar-yonetmeligi-metin.md` | Üretilir: `python3 araclar/yonetmelik2md.py <girdi> <çıktı.md> <kaynak_url> <tarih> [--baslik ...] [--son-degisiklik ...] [--html]`. Yeni konsolide metin gelince yeniden üret; elle düzenleme |
+| `references/mevzuat/6306-uygulama-yonetmeligi.md`, `planli-alanlar-imar-yonetmeligi.md`, `istanbul-imar-yonetmeligi-metin.md` | Üretilir: `python3 araclar/yonetmelik2md.py <girdi> <çıktı.md> <kaynak_url> <tarih> [--baslik ...] [--son-degisiklik ...] [--html]`. Yeni konsolide metin gelince yeniden üret; elle düzenleme. Planlı Alanlar metnine 24.12.2026 RG 33470, mevzuat.gov.tr konsolidesi henüz güncellenmediği için Resmî Gazete metninden işlendi; eski PDF’ten yeniden üretim bu değişikliği siler |
 | `references/mevzuat/6306-yonetmelik-ekleri.md` | KDB'nin "Uygulama Yönetmeliğine Ait Ekler" paketinden (Şubat 2026) dönüştürüldü; yeni paket gelirse yeniden dönüştür |
+| `references/mevzuat/planli-alanlar-imar-yonetmeligi-ekleri.md` | Elle. 24.12.2026 RG 33470 ekinin okunabilen dökümü ve kademeli yürürlük notu; okunamayan küçük punto uydurulmaz |
 | `references/kdb-belgeleri.md` | Üretilir: `python3 araclar/kdb_uret.py` (girdi `araclar/kdb-belgeleri.json`, `kdb-sss.json`; yorumlar betikteki `YORUM` sözlüğünde) |
 | `references/dis-kaynaklar.md` | Elle. Kitap dışı kaynak notları; her not kaynağını, tarihini ve kitapla ilişkisini taşır, kaynağın metni kopyalanmaz |
 | `references/sureler-oranlar.md`, `tuzaklar.md`, `kontrol-listeleri.md`, `kararlar.md`, `mevzuat.md` | **Üretilir.** Elle düzeltme sonraki üretimde silinir. Değişikliği `araclar/basvuru_uret.py` içine (çekirdek tablo, `VER` sözlüğü, ek tuzaklar) ya da girdisine (`araclar/cikarim.json`, `araclar/karsilastirma.json`) yap, sonra yeniden üret |
