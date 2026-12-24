@@ -14,7 +14,7 @@ Depoda bu yönetmeliğin önceki EK-1, EK-9 ve EK-10 formları ayrı metin olara
 
 Konsolide metnin sonundaki Danıştay notları (3) ve (7), önceki EK-9 ve EK-10 hakkında 2019-2020 yürütmeyi durdurma kararlarıdır. 24.12.2026 ekinin bu kararlarla ilişkisi bu dosyada ayrıca değerlendirilmedi.
 
-## EK-1 FORM-1 (PDF s. 3) — 1/1/2028
+## EK-1 FORM-1 (PDF s. 1; basılı s. 3) — 1/1/2028
 
 Görüntüden okunan metin:
 
@@ -59,9 +59,9 @@ Gerçeğe aykırı beyanda bulunduğu tespit edilenlerin işlemleri iptal edilec
 
 Okuma notu: taahhüt paragrafındaki kanun numarası görüntüde 6235’tir. Tarih satırındaki gün/ay/yıl boşlukları formda noktalı bırakılmıştır.
 
-## EK-9 FORM-18 (PDF s. 4-5) — 1/7/2027
+## EK-9 FORM-18 (PDF s. 2–3; basılı s. 4–5) — 1/7/2027
 
-Başlık görüntüde okundu: **EK-9**, **FORM-18**, **YAPI KULLANMA İZİN BELGESİ FORMU**, **Föy 1/a**. Belge başlığı: **YAPI KULLANMA İZİN BELGESİ** / Certificate of permission for use of building.
+Başlık görüntüde okundu: **EK-9**, **FORM-18**, **YAPI KULLANMA İZİN BELGESİ FORMU**, **Föy 1/a** (PDF s. 2). Belge başlığı: **YAPI KULLANMA İZİN BELGESİ** / Certificate of permission for use of building.
 
 Föy 1/a’da okunan bölüm başlıkları:
 
@@ -94,13 +94,13 @@ Görüntüde seçilebilen alan etiketleri (tam liste değildir):
 - 12. Yapıda bulunan bölüm bilgileri: Bölümler; Adet; Toplam Adet; Alan (m²); Toplam Alan (m²).
 - 13. Düzenleyen idare: Teknik İnceleme; Belge Onay Tarihi; Belge Numarası; ONAY; QR kod alanı; “Güvenli elektronik imza bilgisi burada yer alacaktır.”
 
-Föy 1/b **AÇIKLAMALAR** sayfası iki sütunlu ve küçük puntoludur. Taranmış görüntüden güvenilir tam metin çıkarılamadı; bu sayfa dökülmedi. Resmî PDF s. 5 esas alınır.
+Föy 1/b **AÇIKLAMALAR** sayfası (PDF s. 3; basılı s. 5) iki sütunlu ve küçük puntoludur. Taranmış görüntüden güvenilir tam metin çıkarılamadı; bu sayfa dökülmedi. Resmî PDF s. 3 esas alınır.
 
 Onay kutusunun altındaki küçük punto açıklama paragrafı da güvenilir okunamadı; dökülmedi.
 
-## EK-10 FORM-19 (PDF s. 6-7) — 1/7/2027
+## EK-10 FORM-19 (PDF s. 4–5; basılı s. 6–7) — 1/7/2027
 
-Başlık görüntüde okundu: **EK-10**, **FORM-19**, **YAPI RUHSATI FORMU**, **Föy 1/a**. Belge başlığı: **YAPI RUHSATI** / Building licence.
+Başlık görüntüde okundu: **EK-10**, **FORM-19**, **YAPI RUHSATI FORMU**, **Föy 1/a** (PDF s. 4). Belge başlığı: **YAPI RUHSATI** / Building licence.
 
 Föy 1/a’da okunan bölüm başlıkları EK-9 ile aynı numaralı düzendedir; 7. bölüm başlığı görüntüde **PROJE - MÜELLİF BİLGİLERİ** olarak okundu.
 
@@ -110,9 +110,9 @@ EK-9’dan görüntüde ayrılan, okunabilen alanlar:
 - 7. Proje-müellif: Proje Bilgileri (Türü, Onay Tarihi) ve Müellif Bilgileri (Adı Soyadı, T.C. Kimlik No, Sicil No).
 - 13. Düzenleyen idare: Belge Onay Tarihi; Belge Geçerlilik Tarihi; Belge Numarası; ONAY; QR kod alanı.
 
-Diğer bölüm etiketleri EK-9 ile aynı yönde okundu; her hücre tek tek dökülmedi.
+Diğer bölüm etiketleri EK-9 ile aynı yönde okundu; her hücre tek tek dökülmedi. EK-9 Bölüm 3’te bulunan Son Ruhsat Belge Tarihi ve Son Ruhsat Belge No satırları EK-10’da yer almaz; EK-10’da yalnızca İlk Ruhsat Belge Tarihi ve İlk Ruhsat Belge No alanları vardır.
 
-Föy 1/b **AÇIKLAMALAR** sayfası (PDF s. 7) küçük puntoludur ve tam metin olarak dökülmedi. Onay altı küçük punto paragraf da dökülmedi. Resmî PDF esas alınır.
+Föy 1/b **AÇIKLAMALAR** sayfası (PDF s. 5; basılı s. 7) küçük puntoludur ve tam metin olarak dökülmedi. Onay altı küçük punto paragraf da dökülmedi. Resmî PDF esas alınır.
 
 ## Okunamayan yerler
 
