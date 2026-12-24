@@ -1,6 +1,6 @@
 # Planlı Alanlar İmar Yönetmeliği
 
-Resmî konsolide metin: mevzuat.gov.tr, https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.23722.pdf. Kaynak tarihi: 25.11.2026. Son işlenen değişiklik: 01.07.2026 (RG 33297). Yargı kararıyla iptal ya da yürütmesi durdurulan hükümler metinde "(Danıştay ... kararı ile ...)" notuyla gösterilir. Bu dosya resmî metnin otomatik dönüşümüdür; alıntı ve dilekçe için resmî sayfadaki metni esas al ve kullanmadan önce `resmi_gazete_ara` ile daha yeni değişiklik olup olmadığını denetle. Ekler (formlar) bu metinde yoktur; resmî sayfadaki "Ekleri" bağlantısındadır.
+Resmî konsolide metin: mevzuat.gov.tr, https://www.mevzuat.gov.tr/mevzuatmetin/yonetmelik/7.5.23722.pdf. Kaynak tarihi: 25.11.2026. Son işlenen değişiklik: 24.12.2026 (RG 33470), 01.07.2026 (RG 33297) konsolide metni üzerine Resmî Gazete değişikliği işlenerek. Yargı kararıyla iptal ya da yürütmesi durdurulan hükümler metinde "(Danıştay ... kararı ile ...)" notuyla gösterilir. Bu dosya 25.11.2026 tarihli resmî dönüşümün üzerine 24.12.2026 tarihli ve 33470 sayılı Resmî Gazete değişikliğinin işlenmiş hâlidir; alıntı ve dilekçe için resmî sayfadaki metni esas al ve kullanmadan önce `resmi_gazete_ara` ile daha yeni değişiklik olup olmadığını denetle. 24.12.2026 değişikliğinin kademeli yürürlüğü: yayımı tarihinde yürürlüğe girenler metne işlendi; 1/1/2027, 1/7/2027 ve 1/1/2028 tarihli hükümler yürürlükteki metin silinmeden, dipnot (10), (11) ve (12) ile ayrıca gösterildi. Form ekleri bu gövdede yoktur; 24.12.2026 değişikliğiyle gelen EK-1, EK-9 ve EK-10 için `references/mevzuat/planli-alanlar-imar-yonetmeligi-ekleri.md` dosyasına ve resmî ek PDF’ine bak.
 
 **PLANLI ALANLAR İMAR YÖNETMELİĞİ**
 
@@ -188,7 +188,7 @@ edilmemek kaydıyla stadyum projesi bütünlüğü içerisinde yol ve meydanlar�
 
 4) (Ek:RG-01/3/2019-30701) Millet bahçeleri: Halkı doğa ile buluşturan, rekreaktif gereksinimleri karşılayan, afet anında kentin toplanma alanları olarak da kullanılabilecek, yer seçimi, alan büyüklüğü, fonksiyonları ve tasarımı gibi hususların Bakanlıkça hazırlanarak yürürlüğe konulacak Millet Bahçeleri Rehberinde belirlendiği büyük yeşil alanları, yyyy) Yol cephesi: Binanın yola bakan cephesini, zzzz) Yüksek nitelikli konut (rezidans): En az konut şartlarını sağlayan; resepsiyon, güvenlik ve günlük temizlik servisi mekânlarının bulunduğu, sağlık hizmetleri, kuru temizleme, çamaşırhane, taşıma, yemek ve alışveriş servisi hizmetleri ile spor salonu ve yüzme havuzu gibi hizmetlerinin verilebildiği birden fazla bağımsız bölümü ihtiva eden 19 uncu maddede belirtilen yerlerde yapılabilen konut binalarını, aaaaa) Yüksek yapı: Bina yüksekliği 21.50 metreden veya yapı yüksekliği 30.50 metreden fazla olan binaları (Bina yüksekliği 51.50 metreden veya yapı yüksekliği 60.50 metreden daha yüksek olan binalar çok yüksek yapılardır.), bbbbb) Zemin kat: İmar planı veya bu Yönetmelikte öngörülen kat adedine göre en altta yer alan ve su basman kotunun üzerindeki katı, ccccc) Zemin terası: İrtibatlı olduğu katın seviyesini aşmayan, tabi zeminden veya tesviye edilmiş zeminden itibaren en fazla 1.50 metre yükseklikte olan, bağımsız bölümlerin parçası veya binanın ortak alanı olarak kullanılan, döşeme altında kalan kısmı doldurularak kapatılan veya duvar ile çevrilerek gerektiğinde depo olarak kullanılabilen, parsel sınırlarına yan ve arka bahçelerde 3.00
 
-metreden, ön bahçelerde imar planında veya ilgili idarelerin imar yönetmeliklerinde aksine bir hüküm yok ise 3.50 metreden fazla yaklaşmayan ve yapı kitlesinin en fazla iki tarafını çevrelediği terasları, ççççç) Zemin ve temel etüt raporu: Her bir parsel için ayrı ayrı olmak üzere, yapının temel ve statik hesaplarının yapılabilmesi için zemin araştırma verileri ile geoteknik değerlendirmeleri içeren Bakanlıkça belirlenen usul ve esaslar çerçevesinde hazırlanan raporu, ddddd) (Ek:RG-1/7/2026-33297) Süs havuzu: Suyun farklı formlarda ve ölçülerde hareketlendirilmesi suretiyle oluşturulan, görsel ve estetik amaç taşıyan, mimari yapı ile bütünlük arz eden, yüzme amacıyla kullanılmayan, projenin ihtiyaçları doğrultusunda müellif tarafından tasarlanan ve ilgili idaresince uygun görülen şekil ve ebatlarda yapılabilen havuzu, ifade eder.
+metreden, ön bahçelerde imar planında veya ilgili idarelerin imar yönetmeliklerinde aksine bir hüküm yok ise 3.50 metreden fazla yaklaşmayan ve yapı kitlesinin en fazla iki tarafını çevrelediği terasları, ççççç) Zemin ve temel etüt raporu: Her bir parsel için ayrı ayrı olmak üzere, yapının temel ve statik hesaplarının yapılabilmesi için zemin araştırma verileri ile geoteknik değerlendirmeleri içeren Bakanlıkça belirlenen usul ve esaslar çerçevesinde hazırlanan raporu, ddddd) (Ek:RG-1/7/2026-33297) Süs havuzu: Suyun farklı formlarda ve ölçülerde hareketlendirilmesi suretiyle oluşturulan, görsel ve estetik amaç taşıyan, mimari yapı ile bütünlük arz eden, yüzme amacıyla kullanılmayan, projenin ihtiyaçları doğrultusunda müellif tarafından tasarlanan ve ilgili idaresince uygun görülen şekil ve ebatlarda yapılabilen havuzu, eeeee) (Ek:RG-24/12/2026-33470) Yeniden ruhsat: Yapı ruhsatı tarihinden itibaren iki yıl içinde inşasına başlanmayan veya bu süre içinde inşasına başlanmış olmakla birlikte başlama süresi dahil beş yıl içinde tamamlanmayan ve ruhsat yenilemesi yapılmayan, bu nedenlerle ruhsatı hükümsüz hale gelen yapılara düzenlenen yapı ruhsatını, fffff) (Ek:RG-24/12/2026-33470) Ruhsat yenileme: Yapı ruhsatı tarihinden itibaren iki yıl içerisinde inşasına başlanmış, ancak ruhsat süresi olan beş yıl içerisinde tamamlanamayacak yapılarda, süresi içinde yapılan başvuruyla yapı ruhsatı düzenlenerek ruhsatın yenilenmesi işlemini, ifade eder.
 
 ## İKİNCİ BÖLÜM
 
@@ -287,6 +287,8 @@ c) Bitişik nizam parsellerde bitişik yapılacak olan binaların arasında Tür
 (33) (Ek:RG-11/3/2025-32838) Rüzgâr kaynaklı yenilenebilir enerji sistemlerinin yapı inşaat alan hesabında; rüzgâr türbinlerinin tabi veya tesviye edilmiş zemin altı dâhil temel alanı ile kulenin yüzey alanı toplamı dikkate alınır.
 
 (34) (Ek:RG-11/3/2025-32838) Özellik arz eden yapılardan ibadet yeri, sinema, tiyatro, opera, konferans salonu hariç olmak üzere umumi binalardaki ve birden fazla bağımsız bölüme sahip konut yapılarının ortak alanlarındaki katlar arası boşluklarda, can güvenliğini teminen; TS EN 1263-1 Geçici İş Donanımları-Güvenlik Ağları-Bölüm 1: Güvenlik Gereklilikleri, Deney Yöntemleri Standardı ile TS EN 1263-2 Geçici İş Donanımları - Güvenlik Ağları - Bölüm 2: Konumlandırma Sınırları İçin Güvenlik Kuralları Standardına uygun olarak, gerekli ölçülerde güvenlik ağı projelendirilmesi ve yapıdaki imalatların tamamlanmasını müteakiben uygulanması zorunludur. Bu yapılarda güvenlik ağları tesis edilmeden yapı kullanma izin belgesi verilemez. Bu ağların ilgili standardlara göre bakımı, tadilatı veya yenilenmesi bina yönetiminin sorumluluğundadır.
+
+(35) (Ek:RG-24/12/2026-33470) Parsel hudutları dışına taşmamak kaydı ile dıştan güçlendirme kapsamında binanın taşıyıcı sisteminin dış konturlarına betonarme/çelik/kompozit taşıyıcı sistem ve/veya eleman ilaveleri yapılmak suretiyle yapılan güçlendirmeler ile kapalı çıkma altına yapılan güçlendirmelerde ilave kullanım alanı elde edilemez.
 
 ## ÜÇÜNCÜ BÖLÜM
 
@@ -907,6 +909,8 @@ d) (Ek:RG-9/10/2021-31623) Konut bölgelerinde; geleneksel mimari öğeler barı
 (6) Garaj, kalorifer dairesi, odunluk, kömürlük, bodrum katlarda yer alan otoparklar ve benzeri özellik arz eden yerlerin yükseklikleri bu maddede yer alan hükümlere tabi olmayıp, hizmetin gerektirdiği şekilde 2.20 metrenin altında olmamak kaydıyla idaresince tespit ve tayin olunur.
 
 (7) Eğitim, sağlık, sanayi yapıları ile sinema, tiyatro ve konferans salonları, katlı otoparklar, düğün salonu, resmi kurum ve kuruşlara ait binalar ve spor salonları gibi özellik arz eden yapılarda iç yükseklikler, teknolojik ve mimari gereklere göre mimari estetik komisyon kararı ile belirlenir.
+
+(8) (Ek:RG-24/12/2026-33470) Arazi topoğrafyası dolayısıyla üst ve alt kotlardan ayrı giriş imkânı bulunan, birbirleri ile bağlantısı ve kotlar arası geçişi bulunmayan sanayi yapılarının, tabi veya tesviye edilmiş alt ve üst kot seviyesinden çıkış olacak şekilde projelendirilmesi halinde, bu kotlardan giriş alan bağımsız bölümlerin her birinde, ait olduğu bağımsız bölümle bağlantılı olmak üzere asma kat yapılabilir.
 
 **Yapı piyesleri ve ölçüleri**
 
@@ -1606,6 +1610,8 @@ a) Mimarlar tarafından uygulama imar planına, parselasyon planına ve bu Yöne
 
 b) Ayrıca ilgili mühendis ve mimarlarca hazırlanan; asansör avan projesi, ısı ve su yalıtım projesi veya raporu, gürültüye karşı korunma proje veya raporu, yerleşme ve yapının özelliğine göre ilgili idarece istenecek peyzaj projesi de eklenir.
 
+b) (Değişik:RG-24/12/2026-33470)(10) Ayrıca ilgili mühendis ve mimarlarca hazırlanan; asansör avan projesi, ısı ve su yalıtım projesi veya raporu, gürültüye karşı korunma proje veya raporu, yerleşme ve yapının özelliğine göre ilgili idarece istenecek peyzaj projesi ile Binalarda Enerji Performansı Yönetmeliği uyarınca ruhsat eki projeler ile birlikte sunulması zorunlu olan belgeler eklenir. Bu bent 1/1/2027 tarihinde yürürlüğe girer; o tarihe kadar yukarıdaki bent uygulanır.
+
 c) (Ek:RG-25/2/2022-31761) Kullanıcılara teknik gereksinimlerle uyumlu estetik iç mekân tasarımı sunmak amacıyla havaalanı terminal binaları, yatak kapasitesi 300’den fazla olan hastane binaları, yapı inşaat alanı 30.000 m²’den fazla olan alışveriş merkezi binalarının gerekli olan iç mekânları için mimari projeye uygun olarak iç mekânların ayrım, düzen ve tasarımının sistem kesitleri, nokta detayları ve malzeme bilgileri ile birlikte gerekli ölçeklerde (Danıştay Altıncı Dairesinin 30/9/2024 tarihli ve E.:2022/1944; K.:2024/5050 sayılı kararı ile iptal ibare; Danıştay İDDK’nın 17/11/2025 tarihli E.:2025/32, K.:2025/2603 sayılı Onama kararı ile mezkûr karar
 
 kesinleşmiştir.) iç mimarlarca hazırlanan iç mekânların tasarımına dair iç mekân projeleri de eklenir. Bu projelerin ruhsat aşamasında ilgili idareye sunulma zorunluluğu yoktur. Ancak bu projeler yapı kullanma izin belgesi alınmadan önce idareye sunulur.
@@ -1646,7 +1652,7 @@ a) (Ek:RG-23/1/2021-31373) (Değişik:RG-11/3/2025-32838) Binalarda tesis edilec
 
 2) Gri su sistemleri için TS EN 16941-2 Yerinde içilemez su sistemleri - Bölüm 2: Arıtılmış gri suyun (lavabo atık suyu) kullanımına yönelik sistemler standardına uyulur. Gri su sistemlerinde yalnızca duş, küvet gibi yıkanma yerlerinden ve el-yüz yıkama lavabolarından elde edilen hafif gri su toplanabilir. Gri su sistemlerinden temin edilen su yalnızca tuvalet rezervuarlarında/sifonlarında kullanılabilir. Gri su sistemlerinde depolama hacmi, sistemin bağlantılı olduğu rezervuarlarda/sifonlarda kullanılacak günlük toplam su miktarının en az yarısını karşılayacak şekilde, TS EN 16941-2 standardının EK-A’sında verilen yöntemlerden uygun olanı kullanılarak belirlenir. Depolama tankı tahliye hattı, yağmur suyu şebekesine ve binadaki yağmur suyu depolama tankına bağlanamaz, atık su şebekesine bağlanır.
 
-b) (Ek:RG-18/8/2022-31927) Doğalgaz tesis edilecek binalarda bu tesisatın; tüm bağımsız bölümler için bağımsız bölüm girişine konulabilecek doğalgaz sayacına kadar ilgili mevzuat hükümleri ve ilgili standartlara göre projelendirilerek yapılması zorunludur.
+b) (Değişik:RG-24/12/2026-33470) Merkezi ısıtma sistemi tesis edilme zorunluluğu bulunan konut binalarındaki pişirme cihazlarında doğalgaz kullanılmasının yapı sahibince ruhsat başvurusunda talep edilmesi halinde, bu tesisatın tüm bağımsız bölümler için bağımsız bölüm girişine konulabilecek doğalgaz sayacına kadar olan bölümü ilgili mevzuat hükümleri ve ilgili standartlara göre projelendirilerek yapılır.
 
 c) (Ek:RG-12/5/2023-32188)(8) Yüksekliği 30.50 metreyi geçen konutlar ile inşaat alanı 2.000 m2’yi geçen umumun kullanımına mahsus binaların mekanik tesisat proje müellifliği; kamuda veya üniversitelerin ilgili mühendislik bölümlerinde ya da meslek odasına kayıtlı serbest mühendis olarak en az 3 yıl mesleki tecrübesi bulunup, yapı ruhsatı alınmış en az 10.000 m2 ve en az 4 farklı yapının tesisat proje hazırlanma sürecinde aktif olarak bulunan ve bu durumlarını gerekli belgelerle tevsik eden makine mühendislerince üstlenilebilir.
 
@@ -1706,6 +1712,16 @@ Hizmetlerine Dair Yönetmelikte tanımlanan nitelikteki binaların tasarımını
 
 (29) (Ek:RG-25/2/2022-31761) Mimari projede yer alan mekân kodlamasına göre her bir mekânın asgari olarak tavan, döşeme, duvar kaplamaları, kapı-pencere kasa ve kanatları, süpürgelik, merdiven basamak ve rıhtları, küpeşte ve korkuluklar, denizlik ve parapetler ile mekanik ve elektrik tesisat projelerinde yer alan musluk, batarya, lavabo, duy, anahtar, armatür gibi sıva ve kaplama üzeri malzemeler ile yine bu kapsamda olduğu proje müellifince belirlenen diğer malzemelerin mevzuat ve standartlara uygun olarak özelliklerini belirten bilgileri içeren ve ilgisine göre mimari, elektrik ve mekanik tesisat proje müellifleri tarafından hazırlanan mahal listelerinin ilgili projelerin ekinde bulunması gerekir.
 
+(31) (Ek:RG-24/12/2026-33470)(12) Mimar ve mühendislerden;
+
+a) İkinci fıkranın (ç) bendine,
+
+b) Altıncı fıkranın (c) ve (ç) bentlerine,
+
+c) Yedinci fıkranın (c) ve (ç) bentlerine,
+
+göre mesleğini icra edenler, verdikleri hizmetler nedeniyle her türlü kusur ve görevin gereklerini yapmakta ihmal veya gecikme göstermeleri sonucu verdikleri zararlara karşı teminat koşulları Bakanlıkça belirlenecek olan mesleki sorumluluk sigortası yaptırmak zorundadır. Mesleki sorumluluk sigortası ruhsat düzenleme süreçlerinde istenir. 3194 sayılı Kanunun 26 ncı maddesi kapsamındaki yapılarda bu fıkrada belirtilen hizmetlerin kurum tarafından üstlenilmesi halinde bu fıkra uygulanmaz. Bu fıkra 1/1/2028 tarihinde yürürlüğe girer. 25.11.2026 tarihli konsolide metinde 57 nci maddenin (30) numaralı fıkrası yoktur; değişiklik metni eklenen fıkrayı (31) olarak numaralandırır.
+
 **Binalarda tasarruf tedbirleri ve iklim değişikliğine dair ilkeler**
 
 ### MADDE 57/A
@@ -1742,7 +1758,7 @@ b) Gri su toplama sistemlerinin;
 
 ### MADDE 58
 
-(1) Mevcut yapının esaslı tamir ve tadili, yürürlükteki mevzuat hükümlerine aykırı olmaması şartı ile imar planı, bu Yönetmelik hükümleri ve diğer ilgili mevzuat hükümlerine uygun olarak yapılabilir. Ancak, ilave esaslı tamir ve tadil yapılabilmesi için ruhsat alınması zorunludur.
+(1) (Değişik:RG-24/12/2026-33470) Mevcut yapının esaslı tamir ve tadili, ilgili mevzuatında belirtilen yangın ve deprem güvenliğine ilişkin hususlarda yürürlükteki mevzuata ve diğer hususlarda yapının ruhsat aldığı tarihte yürürlükte bulunan mevzuata uygun olması şartı ile imar planına uygun olarak yapılabilir. Ancak, ilave esaslı tamir ve tadil yapılabilmesi için ruhsat alınması zorunludur.
 
 (2) Yapı ruhsatı alınmış olan yeni inşaat, ilave ve esaslı tadillerde, sonradan değişiklik yapılması istendiğinde mimari projenin yeniden tanzim edilmesi gereklidir. Bu değişiklik yapının statik ve tesisat esaslarında da değişiklik yapılmasını gerektirdiği takdirde istenen belgelerde de gerekli değişiklik yapılır. Yapı ruhsatına da bu projelerin tarihleri ve müelliflerin bilgileri yazılır.
 
@@ -1754,7 +1770,7 @@ b) Gri su toplama sistemlerinin;
 
 ### MADDE 59
 
-(1) Basit tamir ve tadiller, balkonlarda yapılan açılır kapanır katlanır cam panel uygulamaları, korkuluk, pergola, çardak/kameriye ve benzerlerinin yapımı ile bölme duvar, bahçe duvarı, duvar kaplamaları, baca, saçak, çatı ve benzeri elemanların tamiri ve pencere değişimi ruhsata tabi değildir. (Ek cümle:RG-25/2/2022-31761) Ayrıca iç mekânların tasarımına dair iç mekân projesi değişikliği ile taşıyıcı sistemi ve yangın güvenliğini etkilemeyen mahal listesi değişiklikleri de ruhsata tabi değildir.
+(1) (Değişik:RG-24/12/2026-33470) Basit tamir ve tadiller ve can güvenliği tedbirleri gözetilmek, binanın bütünüyle görsel uyum arz etmek, meri mevzuattaki şartları sağlamak ve kullanım amacı değiştirilmemek üzere balkonlarda yapılan açılır kapanır katlanır cam panel uygulamaları, korkuluk, pencere değişimi ile pergola, çardak/kameriye ve benzerlerinin yapımı, bölme duvar, bahçe duvarı, duvar kaplamaları, baca, saçak, çatı ve benzeri elemanların tamiri ruhsata tabi değildir. Ayrıca iç mekânların tasarımına dair iç mekân projesi değişikliği ile taşıyıcı sistemi ve yangın güvenliğini etkilemeyen mahal listesi değişiklikleri de ruhsata tabi değildir.
 
 (2) Taşıyıcı sistemi etkilememek ve 634 sayılı Kanun uyarınca muvafakat alınmak kaydıyla; binalarda enerji kimlik belgesi sınıfı en az "C" olacak şekilde mesleki yeterlilik sertifikalı uygulayıcılar tarafından yapılacak ısı yalıtımı uygulamaları (Ek ibare:RG-18/8/2022-31927) ilgili dağıtım şirketinden gerekli izinler alınmak şartıyla katı ve sıvı yakıtlı sistemlerden doğalgaz yakıtlı sistemlere dönüşüm uygulamaları ve bağımsız bölümlere tesis edilecek doğalgaz tesisatı ile binanın kendi ihtiyacı için yapılacak güneş kaynaklı yenilenebilir enerji sistemleri (Ek ibare:RG-11/3/2025-32838) , site ve apartmanların ortak otopark alanlarında elektrikli araç şarj ünitelerinin kurulumu için yapılması zaruri olan elektrik tesisatı ruhsata tabi değildir. Bunlara ait uygulama projelerinin hazırlanması ve fenni mesuliyetin üstlenildiğine dair taahhütname ile birlikte ilgili idareye sunulması, binanın projesindeki mimari görünüşlere bağlı kalınması ve idaresinden izin alınması zorunludur. (Ek cümle:RG- 31/12/2022-32060) Yapı kayıt belgesi bulunan binaların ihtiyacı için yapılacak güneş kaynaklı yenilenebilir enerji sistemleri de bu fıkra kapsamında değerlendirilir.
 
@@ -1764,7 +1780,9 @@ b) Gri su toplama sistemlerinin;
 
 a) Otopark Yönetmeliği kapsamında bağımsız bölüm için ayrılması gereken otopark sayısı ile sınırlı olacak şekilde, en az iki yanı açık, iç yüksekliği 3.00 metreyi aşmayan, bahçe mesafeleri içinde de yapılabilen ve yangına dayanıklı malzemeden olacak şekilde takılıp sökülür nitelikte metal profiller üzerine basit garaj örtüsü yapılması,
 
-b) Binanın giriş kapısı önünde alanı 7 m2’yi ve iç yüksekliği 3.00 metreyi aşmamak üzere dış mekâna açılan sökülür takılır nitelikte malzemeden rüzgârlık holü yapılması, ruhsata tabi değildir.
+b) Binanın giriş kapısı önünde alanı 7 m2’yi ve iç yüksekliği 3.00 metreyi aşmamak üzere dış mekâna açılan sökülür takılır nitelikte malzemeden rüzgârlık holü yapılması,
+
+c) (Ek:RG-24/12/2026-33470) İlgili projelerinin hazırlanarak fenni mesuliyetin üstlenildiğine dair taahhütname ile birlikte ilgili idareye sunulması suretiyle ilgili idaresinden izin alınmak ve kullanım amacı değiştirilmemek üzere, çatı piyesi önü teras alanının %40’ını ve mahya kotunu aşmamak, parapete en az 1 metrelik mesafe bırakılmak, yağmur suyu drenaj önlemleri alınmak şartıyla, çatı piyesi önü teraslarda çatı eğimi ile uyumlu olacak şekilde üstü sökülür-takılır hafif malzemeden, kenarları ise açılır-kapanır veya katlanır nitelikte cam panellerden oluşan, hiçbir surette ilave kapalı kullanım alanı veya piyes oluşturmayan uygulamalar, ruhsata tabi değildir.
 
 (5) (Ek:RG-1/7/2026-33297) Bu fıkranın yürürlüğe girmesinden önce yürürlükte olan mevzuata uygun olarak yapılmış bodrum hariç 3 katı geçmeyen tek bağımsız bölüme sahip müstakil konutlarda, fen ve sanat kuralları ile ilgili standartlara uygun olmak, taşıyıcı sistemle ilgili gerekli tedbirlerin alınması, ilgili idaresince gerekli görülen tüm projelerin hazırlanması ve fenni mesuliyetlerinin üstlenildiğine dair taahhütnameler ile birlikte ilgili idarece tadilata izin verilmesi kaydıyla bina içinde asansör ve/veya erişilebilirlik standartlarına uygun kaldırma iletme platformu tesis edilebilir. İlgili mevzuatlarında alınması gerekli izinler saklı kalmak kaydıyla asansörün ve/veya erişilebilirlik standartlarına uygun kaldırma iletme platformunun kullanılabilmesi için ilgili idaresince projelerine, fen ve sanat kurallarına uygun yapıldığının tespiti gerekir.
 
@@ -1852,6 +1870,8 @@ parsellerde yapılacak binalara istinat duvarı tamamlanmadan önce hiçbir şek
 
 (1) Yapı tamamlandığında tamamının veya kısmen kullanılması mümkün kısımları tamamlandığında bu kısımlarının kullanılabilmesi için, mal sahibinin müracaatı üzerine yapı ruhsatını veren ilgili idareden izin alınması zorunludur. Bu iznin alınması için ilgili idareye yapılan başvuru dilekçesi ekinde, fenni mesullerin veya yapı denetim kuruluşlarının yapının ruhsat eki projelerine, fen ve sağlık kurallarına uygun olarak yapılıp yapılmadığını, mevzuata uygun malzeme kullanılıp kullanılmadığını belirten raporları, yetki belgesini haiz mimar, mühendis veya kuruluşlarca tanzim edilen enerji kimlik belgesi ile yapıya ilişkin fotoğrafları yer alır.
 
+(1) (Değişik ibare:RG-24/12/2026-33470)(10) Yapı tamamlandığında tamamının veya kısmen kullanılması mümkün kısımları tamamlandığında bu kısımlarının kullanılabilmesi için, mal sahibinin müracaatı üzerine yapı ruhsatını veren ilgili idareden izin alınması zorunludur. Bu iznin alınması için ilgili idareye yapılan başvuru dilekçesi ekinde, fenni mesullerin veya yapı denetim kuruluşlarının yapının ruhsat eki projelerine, fen ve sağlık kurallarına uygun olarak yapılıp yapılmadığını, mevzuata uygun malzeme kullanılıp kullanılmadığını belirten raporları, yetki belgesini haiz mimar, mühendis veya kuruluşlarca tanzim edilen enerji kimlik belgesi ile yapıya ilişkin fotoğrafları ve Bakanlıkça belirlenecek projelerde uygulanmak üzere bina yaşam döngüsü analizi yer alır. Bu ibare 1/1/2027 tarihinde yürürlüğe girer; o tarihe kadar yukarıdaki fıkra uygulanır.
+
 (2) İlgili idareler, yapı kullanma izni işlemlerinde; uydu antenleri ve diğer haberleşme antenleri ile telefon, televizyon, kablo tv ve (Ek ibare:RG-30/9/2017- 30196) (2) fiberoptik internet gibi, sesli ve görüntülü haberleşme ve iletişim sistemlerine dair tesisatı, kullanıcıların aynı hizmeti aynı anda farklı kuruluşlardan sağlanmasına imkân veren çoklu sisteme uygun olarak ve görüntü ve haberleşme kirliliğine yol açmayacak şekilde tesis edilip edilmediğini, ticari binalarda standartlara uygun ve görüntü kirliliğine yol açmayacak şekilde tabela yeri bırakılıp bırakılmadığını, binalarda usulüne uygun atık ayrıştırma bacası yapılıp yapılmadığını, ilgili mevzuatına uygun olarak yenilenebilir enerji kaynaklarından faydalanılıp faydalanılmadığını, sitelerde gri su toplama havuzu, dış güvenlik kamerası tesisatı ve benzeri önlemlerin alınıp alınmadığını varsa projesini de dikkate alarak denetlemek zorundadır.
 
 (3) (Değişik:RG-27/12/2019-30991) Mal sahibinin yapı kullanma izni müracaatı üzerine ruhsat vermeye yetkili idare, ayrıca bir başvuru aramaksızın yapının ruhsat ve eklerine, fen ve sağlık kurallarına uygun olarak tamamlanıp tamamlanmadığını belirler.
@@ -1892,7 +1912,7 @@ parsellerde yapılacak binalara istinat duvarı tamamlanmadan önce hiçbir şek
 
 (6) Başvuru sahiplerinden numarataj veya kanal işlemlerine ilişkin belge istenmez. Belediyelerin numarataj ve kanal işlemlerinden sorumlu birim veya kurumları söz konusu bilgileri elektronik ortamda kayıt altına almakla ve yapı kullanma izni vermeye yetkili idarelerle paylaşmakla yükümlüdür.
 
-(7) Yapı kullanma izni vermeye yetkili idarece, birinci fıkrada belirtilenler haricinde başvuru sahibinden; kullanılan malzemenin irsaliye ve faturası, doğalgaz uygunluk belgesi, yangın güvenlik (itfaiye) raporu, sığınak raporu, emlak alım vergisi ve ilişik kesme belgesi, yapı denetim kuruluşu tarafından gerçekleştirilen temel, toprak ve ısı yalıtım vizeleri başta olmak üzere herhangi bir vize işlemi için ilgili idarece hazırlanacak onay belgesi, çevre düzenine ilişkin yazı, işgaliye borcu olmadığına ilişkin yazı, vergi dairelerinden vergi borcu olmadığına ilişkin belge, belediye tarafından alınan vergi ve harçların makbuzları ve buna benzer belgeler de istenmez.
+(7) Yapı kullanma izni vermeye yetkili idarece, birinci fıkrada belirtilenler haricinde başvuru sahibinden; kullanılan malzemenin irsaliye ve faturası, doğalgaz uygunluk belgesi, (Ek ibare:RG-24/12/2026-33470) yürürlükteki yangın mevzuatı ile belirtilenler dışında yangın güvenlik (itfaiye) raporu, sığınak raporu, emlak alım vergisi ve ilişik kesme belgesi, yapı denetim kuruluşu tarafından gerçekleştirilen temel, toprak ve ısı yalıtım vizeleri başta olmak üzere herhangi bir vize işlemi için ilgili idarece hazırlanacak onay belgesi, çevre düzenine ilişkin yazı, işgaliye borcu olmadığına ilişkin yazı, vergi dairelerinden vergi borcu olmadığına ilişkin belge, belediye tarafından alınan vergi ve harçların makbuzları ve buna benzer belgeler de istenmez.
 
 (8) İlgili idareler, bu maddede yapı kullanma izin belgesi için öngörülen elektronik ortamda veri paylaşımına ilişkin tedbirleri almak ve bu verileri yapı kullanma izni vermeye yetkili idarelerin erişimine açmakla yükümlüdür.
 
@@ -2084,7 +2104,7 @@ olarak, ilgili işlem tarihinde yürürlükte olan Yönetmeliğin 30/5/2013 tari
 
 (6) numaralı alt bentlerinde belirtilen zorunluluklar aranmaz.
 
-(10) (Ek:RG-1/7/2026-33297) Bu Yönetmeliğin yürürlük tarihinden önce ilgili mevzuat doğrultusunda yapımı tamamlanıp yapı kullanma izni almış yapılarda, mevcut yapının emsal ve inşaat alanını, kullanım amacını, tadilata konu olmayan bağımsız bölümlerin arsa paylarını, saçak seviyesi ve yapı yaklaşma mesafelerini ihlal etmemek, binanın taşıyıcı sistemini olumsuz etkilememek, ayrıca yürürlükteki yangın, deprem, ısı ve su yalıtımı, çevre ve enerji verimliliği ile ilgili tedbirlerin alınması
+(10) (Mülga:RG-24/12/2026-33470) Yürürlükten kaldırılan önceki metin: (Ek:RG-1/7/2026-33297) Bu Yönetmeliğin yürürlük tarihinden önce ilgili mevzuat doğrultusunda yapımı tamamlanıp yapı kullanma izni almış yapılarda, mevcut yapının emsal ve inşaat alanını, kullanım amacını, tadilata konu olmayan bağımsız bölümlerin arsa paylarını, saçak seviyesi ve yapı yaklaşma mesafelerini ihlal etmemek, binanın taşıyıcı sistemini olumsuz etkilememek, ayrıca yürürlükteki yangın, deprem, ısı ve su yalıtımı, çevre ve enerji verimliliği ile ilgili tedbirlerin alınması
 
 kaydıyla yapılacak esaslı tadilat işlemleri, yapı ruhsatının düzenlendiği tarihte yürürlükte olan Yönetmelik hükümlerine göre sonuçlandırılabilir.
 
@@ -2148,7 +2168,15 @@ kaydıyla yapılacak esaslı tadilat işlemleri, yapı ruhsatının düzenlendi�
 
 (9) Bu değişiklik 1/1/2026 tarihinde yürürlüğe girer.
 
+(10) Bu değişiklik 1/1/2027 tarihinde yürürlüğe girer.
+
+(11) Bu değişiklik 1/7/2027 tarihinde yürürlüğe girer.
+
+(12) Bu değişiklik 1/1/2028 tarihinde yürürlüğe girer.
+
 **Ekleri için tıklayınız**
+
+24.12.2026 tarihli ve 33470 sayılı Resmî Gazete değişikliği EK-1 FORM-1’i 1/1/2028’de, EK-9 ve EK-10’u 1/7/2027’de değiştirir. Bu tarihlere kadar önceki ekler uygulanır. Okunabilen form metni ve okunamayan küçük punto için `references/mevzuat/planli-alanlar-imar-yonetmeligi-ekleri.md`; resmî ek: https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-2-1.pdf
 
 **Yönetmeliğin Yayımlandığı Resmî Gazete’nin**
 
@@ -2156,4 +2184,4 @@ kaydıyla yapılacak esaslı tadilat işlemleri, yapı ruhsatının düzenlendi�
 
 **Yönetmelikte Değişiklik Yapan Yönetmeliklerin Yayımlandığı Resmî Gazetelerin**
 
-Tarihi Sayısı 1. 30/9/2017 30196 2. 6/2/2018 30324 3. 28/7/2018 30492 4. 27/10/2018 30578 5. 01/3/2019 30701 6. 25/7/2019 30842 7. 27/12/2019 30991 8. 11/3/2020 31065 9. 23/1/2021 31373 10. 11/7/2021 31538 11. 1/8/2021 31555 12. 9/10/2021 31623 13. 25/2/2022 31761 14. 18/8/2022 31927 15. 31/12/2022 32060 16 12/5/2023 32188 17. 12/8/2023 32277 18. 13/1/2024 32428 19. 28/1/2025 32796 20. 11/3/2025 32838 21. 13/8/2025 32985 22. 14/1/2026 33137 23. 1/7/2026 33297
+Tarihi Sayısı 1. 30/9/2017 30196 2. 6/2/2018 30324 3. 28/7/2018 30492 4. 27/10/2018 30578 5. 01/3/2019 30701 6. 25/7/2019 30842 7. 27/12/2019 30991 8. 11/3/2020 31065 9. 23/1/2021 31373 10. 11/7/2021 31538 11. 1/8/2021 31555 12. 9/10/2021 31623 13. 25/2/2022 31761 14. 18/8/2022 31927 15. 31/12/2022 32060 16 12/5/2023 32188 17. 12/8/2023 32277 18. 13/1/2024 32428 19. 28/1/2025 32796 20. 11/3/2025 32838 21. 13/8/2025 32985 22. 14/1/2026 33137 23. 1/7/2026 33297 24. 24/12/2026 33470
